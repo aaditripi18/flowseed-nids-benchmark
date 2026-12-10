@@ -1,0 +1,32 @@
+\begin{tabular}{lrrrrrrrr}
+\toprule
+ & \multicolumn{2}{c}{UNSW} & \multicolumn{2}{c}{ToN} & \multicolumn{2}{c}{BoT} & \multicolumn{2}{c}{CIC18} \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5} \cmidrule(lr){6-7} \cmidrule(lr){8-9}
+Method & $B{=}50$ & $B{=}100$ & $B{=}50$ & $B{=}100$ & $B{=}50$ & $B{=}100$ & $B{=}50$ & $B{=}100$ \\
+\midrule
+\multicolumn{9}{l}{\emph{Selection + propagation}} \\
+FLOWSEED & \underline{18.7\,$\pm$\,4.0} & 18.3\,$\pm$\,4.0 & \underline{34.2\,$\pm$\,8.3} & \underline{42.0\,$\pm$\,5.4} & \underline{37.5\,$\pm$\,2.7} & \underline{38.8\,$\pm$\,2.9} & \underline{23.7\,$\pm$\,4.8} & \underline{30.0\,$\pm$\,3.9} \\
+Random & 14.7\,$\pm$\,2.6 & \underline{19.0\,$\pm$\,4.5} & 28.0\,$\pm$\,6.3 & 33.1\,$\pm$\,3.8 & \underline{37.5\,$\pm$\,1.8} & \underline{38.8\,$\pm$\,1.0} & \underline{22.7\,$\pm$\,6.8} & \underline{32.8\,$\pm$\,4.4} \\
+Margin & \underline{17.4\,$\pm$\,6.2} & \underline{20.5\,$\pm$\,3.7} & 30.0\,$\pm$\,5.5 & 32.6\,$\pm$\,7.0 & \underline{37.3\,$\pm$\,3.3} & \underline{36.8\,$\pm$\,5.2} & 22.6\,$\pm$\,3.7 & 22.1\,$\pm$\,4.5 \\
+$k$-Center & \underline{15.6\,$\pm$\,2.8} & 13.1\,$\pm$\,2.7 & 20.8\,$\pm$\,5.0 & 22.1\,$\pm$\,6.2 & 31.6\,$\pm$\,3.1 & 31.3\,$\pm$\,3.8 & 17.3\,$\pm$\,3.5 & 23.1\,$\pm$\,3.5 \\
+TypiClust & \underline{16.8\,$\pm$\,2.8} & \underline{21.6\,$\pm$\,4.6} & \textbf{38.4\,$\pm$\,5.7} & \textbf{47.6\,$\pm$\,5.7} & \underline{38.9\,$\pm$\,2.8} & \underline{39.5\,$\pm$\,1.4} & \underline{27.1\,$\pm$\,5.5} & \underline{31.8\,$\pm$\,4.7} \\
+ProbCover & \underline{19.2\,$\pm$\,1.6} & \underline{23.0\,$\pm$\,1.6} & 27.5\,$\pm$\,3.8 & 37.9\,$\pm$\,2.1 & \underline{37.5\,$\pm$\,0.8} & \underline{38.2\,$\pm$\,2.7} & 26.6\,$\pm$\,1.9 & 26.9\,$\pm$\,2.8 \\
+MaxHerding & \underline{18.6\,$\pm$\,2.2} & \textbf{23.2\,$\pm$\,1.2} & 17.3\,$\pm$\,11.2 & 17.6\,$\pm$\,11.1 & \underline{39.4\,$\pm$\,1.2} & \underline{39.5\,$\pm$\,2.0} & 25.9\,$\pm$\,1.7 & 28.0\,$\pm$\,4.7 \\
+\multicolumn{9}{l}{\emph{Selection, backbone only (-plain)}} \\
+FLOWSEED-plain & \underline{16.6\,$\pm$\,4.9} & 17.5\,$\pm$\,4.6 & 29.4\,$\pm$\,4.2 & 38.6\,$\pm$\,4.5 & \underline{34.1\,$\pm$\,4.2} & \underline{37.3\,$\pm$\,2.9} & \underline{24.2\,$\pm$\,4.9} & \underline{30.8\,$\pm$\,3.7} \\
+Random-plain & 13.3\,$\pm$\,2.3 & 17.1\,$\pm$\,4.1 & 27.1\,$\pm$\,8.5 & 31.4\,$\pm$\,5.2 & \underline{34.2\,$\pm$\,4.4} & \underline{37.7\,$\pm$\,2.4} & \underline{23.0\,$\pm$\,8.8} & \underline{34.5\,$\pm$\,6.0} \\
+Margin-plain & \underline{15.9\,$\pm$\,6.0} & 21.2\,$\pm$\,1.9 & 29.6\,$\pm$\,5.9 & 29.9\,$\pm$\,9.4 & \underline{34.6\,$\pm$\,4.8} & \underline{36.0\,$\pm$\,5.0} & 22.3\,$\pm$\,4.8 & \underline{29.6\,$\pm$\,8.3} \\
+$k$-Center-plain & 15.4\,$\pm$\,2.4 & 19.0\,$\pm$\,2.2 & 19.0\,$\pm$\,6.0 & 21.9\,$\pm$\,3.3 & \underline{33.0\,$\pm$\,5.2} & 30.7\,$\pm$\,6.8 & 18.0\,$\pm$\,2.6 & 25.1\,$\pm$\,5.9 \\
+TypiClust-plain & \underline{17.0\,$\pm$\,4.1} & \underline{20.8\,$\pm$\,4.1} & \underline{38.0\,$\pm$\,5.0} & \underline{46.6\,$\pm$\,4.2} & \underline{34.5\,$\pm$\,4.6} & \underline{39.5\,$\pm$\,3.0} & \underline{26.4\,$\pm$\,5.3} & \underline{34.3\,$\pm$\,5.5} \\
+ProbCover-plain & \underline{19.6\,$\pm$\,1.0} & \underline{22.5\,$\pm$\,1.6} & 27.7\,$\pm$\,6.2 & 40.3\,$\pm$\,1.4 & \underline{37.2\,$\pm$\,1.5} & 36.8\,$\pm$\,2.2 & \underline{28.7\,$\pm$\,1.5} & 32.9\,$\pm$\,2.7 \\
+MaxHerding-plain & \underline{19.0\,$\pm$\,1.6} & \underline{22.9\,$\pm$\,1.4} & 14.2\,$\pm$\,11.6 & 15.6\,$\pm$\,13.7 & \textbf{39.7\,$\pm$\,4.3} & \textbf{39.6\,$\pm$\,2.2} & \textbf{28.8\,$\pm$\,1.6} & \textbf{35.0\,$\pm$\,3.4} \\
+\multicolumn{9}{l}{\emph{Learners on uniformly random labels}} \\
+Supervised & \underline{16.2\,$\pm$\,4.5} & \underline{19.7\,$\pm$\,5.6} & 28.2\,$\pm$\,6.2 & 35.5\,$\pm$\,5.4 & \underline{36.3\,$\pm$\,3.6} & \underline{37.6\,$\pm$\,4.2} & 21.3\,$\pm$\,5.6 & \underline{30.7\,$\pm$\,8.6} \\
+Self-training & \underline{15.5\,$\pm$\,4.9} & \underline{18.3\,$\pm$\,4.5} & 27.2\,$\pm$\,4.4 & 35.4\,$\pm$\,7.1 & \underline{35.3\,$\pm$\,3.9} & \underline{37.6\,$\pm$\,4.1} & 19.8\,$\pm$\,6.7 & \underline{29.4\,$\pm$\,8.2} \\
+Label spreading & 14.5\,$\pm$\,2.8 & 16.4\,$\pm$\,3.3 & 19.3\,$\pm$\,4.7 & 22.3\,$\pm$\,3.9 & 19.6\,$\pm$\,7.6 & 22.1\,$\pm$\,6.5 & 15.5\,$\pm$\,4.9 & 20.5\,$\pm$\,6.9 \\
+TabPFN v2 & \textbf{19.7\,$\pm$\,3.1} & \underline{21.4\,$\pm$\,5.3} & 26.9\,$\pm$\,4.8 & 35.6\,$\pm$\,7.4 & \underline{36.9\,$\pm$\,4.2} & \underline{37.1\,$\pm$\,3.0} & \underline{22.4\,$\pm$\,6.2} & \underline{31.4\,$\pm$\,9.6} \\
+TabICL v2 & \underline{19.5\,$\pm$\,2.7} & \underline{20.6\,$\pm$\,4.5} & 29.0\,$\pm$\,5.9 & 37.9\,$\pm$\,7.0 & \underline{36.6\,$\pm$\,4.2} & \underline{37.8\,$\pm$\,3.5} & \underline{22.9\,$\pm$\,6.6} & \underline{31.7\,$\pm$\,8.9} \\
+\midrule
+Oracle (all pool labels) & 56.4 & 56.4 & 74.7 & 74.7 & 55.2 & 55.2 & 65.9 & 65.9 \\
+\bottomrule
+\end{tabular}

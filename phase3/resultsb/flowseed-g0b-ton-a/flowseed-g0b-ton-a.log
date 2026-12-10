@@ -1,0 +1,11 @@
+[{"stream_name":"stdout","time":17.837414865,"data":"15:25:57 env {'dataset': 'NF-ToN-IoT-v3', 'seeds': [0, 1, 2], 'smoke': False, 'python': '3.13.16', 'kaggle': True, 'amendment': 'A5 attack families', 'torch': '2.11.0+cu130', 'cuda': True, 'gpu': 'Tesla T4'}\n"}
+,{"stream_name":"stdout","time":17.837483980000002,"data":"15:25:57 downloading NF-ToN-IoT-v3 417476635 bytes\n"}
+,{"stream_name":"stdout","time":177.550443915,"data":"15:28:37 data {'n': 27520260, 'pool': 16512156, 'test': 8256078, 'pool_counts': {'Backdoor': 0, 'Benign': 12099232, 'ddos': 2468714, 'dos': 203456, 'injection': 381777, 'mitm': 0, 'password': 0, 'ransomware': 0, 'scanning': 1358977, 'xss': 0}, 'test_counts': {'Backdoor': 203384, 'Benign': 3146987, 'ddos': 466511, 'dos': 0, 'injection': 0, 'mitm': 6013, 'password': 1594777, 'ransomware': 3971, 'scanning': 0, 'xss': 2834435}, 'scored': ['Benign', 'ddos'], 'load_secs': 159.7}\n"}
+,{"stream_name":"stdout","time":177.55090564099999,"data":"15:28:37 NOT SCORABLE: fewer than 3 scored families (Amendment A5)\n"}
+,{"stream_name":"stderr","time":182.811934124,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":182.811962992,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":183.078930733,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":183.078956401,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":183.886629976,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":184.972361073,"data":"[NbConvertApp] Writing 363029 bytes to __results__.html\n"}
+]

@@ -1,0 +1,21 @@
+ds,budget,best,best_mean,best_ci,flowseed,flowseed_pos,n_seeds,n_sig_behind,n_arms,oracle
+UNSW,20,FLOWSEED,17.45,"[np.float64(13.83), np.float64(21.06)]",17.45,best,5,0,19,56.44
+UNSW,50,TABPFN,19.75,"[np.float64(17.8), np.float64(21.52)]",18.74,not separable,10,4,19,56.44
+UNSW,100,MAXHERDING,23.22,"[np.float64(22.52), np.float64(23.92)]",18.25,behind,10,7,19,56.44
+UNSW,200,MARGIN-PLAIN,25.02,"[np.float64(19.68), np.float64(30.36)]",23.19,not separable,5,0,19,56.44
+UNSW,500,TYPICLUST,30.4,"[np.float64(26.99), np.float64(32.9)]",29.38,not separable,5,0,19,56.44
+ToN,20,TYPICLUST,29.93,"[np.float64(26.32), np.float64(33.43)]",26.76,not separable,5,0,19,74.65
+ToN,50,TYPICLUST,38.36,"[np.float64(34.94), np.float64(41.59)]",34.24,not separable,10,16,19,74.65
+ToN,100,TYPICLUST,47.59,"[np.float64(44.39), np.float64(50.98)]",42.02,not separable,10,16,19,74.65
+ToN,200,TYPICLUST-PLAIN,52.77,"[np.float64(50.94), np.float64(54.2)]",47.06,not separable,5,0,19,74.65
+ToN,500,TYPICLUST-PLAIN,57.66,"[np.float64(55.38), np.float64(59.87)]",48.52,not separable,5,0,19,74.65
+BoT,20,MAXHERDING,38.35,"[np.float64(36.33), np.float64(41.15)]",35.02,not separable,5,0,19,55.18
+BoT,50,MAXHERDING-PLAIN,39.69,"[np.float64(37.12), np.float64(42.15)]",37.52,not separable,10,2,19,55.18
+BoT,100,MAXHERDING-PLAIN,39.59,"[np.float64(38.31), np.float64(40.9)]",38.79,not separable,10,4,19,55.18
+BoT,200,TYPICLUST-PLAIN,44.42,"[np.float64(41.08), np.float64(48.02)]",38.92,not separable,5,0,19,55.18
+BoT,500,TYPICLUST-PLAIN,44.62,"[np.float64(42.57), np.float64(46.74)]",39.97,not separable,5,0,19,55.18
+CIC18,20,MAXHERDING-PLAIN,22.36,"[np.float64(18.0), np.float64(26.37)]",12.72,not separable,5,0,19,65.89
+CIC18,50,MAXHERDING-PLAIN,28.82,"[np.float64(27.79), np.float64(29.69)]",23.7,not separable,10,9,19,65.89
+CIC18,100,MAXHERDING-PLAIN,34.96,"[np.float64(32.91), np.float64(36.89)]",30.05,not separable,10,7,19,65.89
+CIC18,200,RANDOM-PLAIN,45.18,"[np.float64(42.28), np.float64(48.62)]",35.74,not separable,5,0,19,65.89
+CIC18,500,TABICL,53.74,"[np.float64(49.81), np.float64(55.85)]",39.26,not separable,5,0,19,65.89

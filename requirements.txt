@@ -1,0 +1,8 @@
+# analysis (paper/analysis.py)
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+matplotlib>=3.8
+# experiment runners (phase3/src/*_run.py; run on Kaggle, which provides these)
+torch>=2.1
+scikit-learn>=1.3

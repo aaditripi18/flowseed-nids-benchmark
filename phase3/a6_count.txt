@@ -1,0 +1,86 @@
+
+== NF-UNSW-NB15-v3: n=2,365,424  scored 10 -> SCORABLE;  test flows earlier than latest pool flow: 27.2%
+   Analysis                     n        1,226  pool          735  test         368  SCORED
+   Backdoor                     n        4,659  pool        2,795  test       1,398  SCORED
+   Benign                       n    2,237,731  pool    1,342,638  test     671,320  SCORED
+   DoS                          n        5,980  pool        3,588  test       1,794  SCORED
+   Exploits                     n       42,748  pool       25,648  test      12,825  SCORED
+   Fuzzers                      n       33,816  pool       20,289  test      10,145  SCORED
+   Generic                      n       19,651  pool       11,790  test       5,896  SCORED
+   Reconnaissance               n       17,074  pool       10,244  test       5,123  SCORED
+   Shellcode                    n        2,381  pool        1,428  test         715  SCORED
+   Worms                        n          158  pool           94  test          48  SCORED
+
+== NF-ToN-IoT-v3: n=27,520,260  scored 10 -> SCORABLE;  test flows earlier than latest pool flow: 94.3%
+   Backdoor                     n      203,384  pool      122,030  test      61,016  SCORED
+   Benign                       n   16,792,214  pool   10,075,328  test   5,037,665  SCORED
+   ddos                         n    4,141,256  pool    2,484,753  test   1,242,377  SCORED
+   dos                          n      203,456  pool      122,073  test      61,037  SCORED
+   injection                    n      381,777  pool      229,066  test     114,534  SCORED
+   mitm                         n        6,013  pool        3,607  test       1,804  SCORED
+   password                     n    1,594,777  pool      956,866  test     478,434  SCORED
+   ransomware                   n        3,971  pool        2,382  test       1,192  SCORED
+   scanning                     n    1,358,977  pool      815,386  test     407,694  SCORED
+   xss                          n    2,834,435  pool    1,700,661  test     850,331  SCORED
+
+== NF-BoT-IoT-v3: n=16,933,808  scored 5 -> SCORABLE;  test flows earlier than latest pool flow: 100.0%
+   Benign                       n       51,989  pool       31,193  test      15,597  SCORED
+   DDoS                         n    7,150,882  pool    4,290,529  test   2,145,265  SCORED
+   DoS                          n    8,034,190  pool    4,820,514  test   2,410,257  SCORED
+   Reconnaissance               n    1,695,132  pool    1,017,079  test     508,540  SCORED
+   Theft                        n        1,615  pool          969  test         485  SCORED
+
+== NF-CSE-CIC-IDS2018-v3: n=20,115,529  scored 15 -> SCORABLE;  test flows earlier than latest pool flow: 90.6%
+   Benign                       n   17,514,626  pool   10,508,775  test   5,254,388  SCORED
+   Bot                          n      207,703  pool      124,621  test      62,311  SCORED
+   Brute_Force_-Web             n        1,618  pool          970  test         486  SCORED
+   Brute_Force_-XSS             n          480  pool          288  test         144  SCORED
+   DDOS_attack-HOIC             n    1,032,311  pool      619,386  test     309,694  SCORED
+   DDOS_attack-LOIC-UDP         n        3,450  pool        2,070  test       1,035  SCORED
+   DDoS_attacks-LOIC-HTTP       n      288,589  pool      173,153  test      86,577  SCORED
+   DoS_attacks-GoldenEye        n       61,300  pool       36,780  test      18,390  SCORED
+   DoS_attacks-Hulk             n      100,076  pool       60,045  test      30,023  SCORED
+   DoS_attacks-SlowHTTPTest     n      105,550  pool       63,330  test      31,665  SCORED
+   DoS_attacks-Slowloris        n       36,040  pool       21,624  test      10,812  SCORED
+   FTP-BruteForce               n      386,720  pool      232,032  test     116,016  SCORED
+   Infilteration                n      188,152  pool      112,891  test      56,446  SCORED
+   SQL_Injection                n          440  pool          264  test         132  SCORED
+   SSH-Bruteforce               n      188,474  pool      113,084  test      56,543  SCORED
+
+== CIDDS-001 OpenStack: n=31,287,933  scored 5 -> SCORABLE;  test flows earlier than latest pool flow: 10.3%
+   bruteForce                   n        4,992  pool        2,995  test       1,498  SCORED
+   dos                          n    2,959,027  pool    1,775,416  test     887,709  SCORED
+   normal                       n   28,051,906  pool   16,831,143  test   8,415,572  SCORED
+   pingScan                     n        6,090  pool        3,654  test       1,827  SCORED
+   portScan                     n      265,918  pool      159,550  test      79,776  SCORED
+
+== CIDDS-001 ExternalServer: n=671,241  scored 3 -> SCORABLE;  test flows earlier than latest pool flow: 8.3%
+   bruteForce                   n        2,448  pool        1,468  test         735  SCORED
+   normal                       n      134,240  pool       80,544  test      40,272  SCORED
+   portScan                     n       18,719  pool       11,231  test       5,616  SCORED
+   suspicious                   n      437,911  pool      262,746  test     131,374  
+   unknown                      n       77,923  pool       46,753  test      23,377  
+
+== LITNET-2020: n=39,603,674  scored 13 -> SCORABLE;  test flows earlier than latest pool flow: 71.1%
+   http_f                       n       22,959  pool       13,775  test       6,888  SCORED
+   icmp_f                       n       23,256  pool       13,953  test       6,977  SCORED
+   icmp_smf                     n      118,958  pool       71,374  test      35,688  SCORED
+   normal                       n   36,423,860  pool   21,854,316  test  10,927,158  SCORED
+   smtp_b                       n          747  pool          448  test         225  SCORED
+   tcp_land                     n       52,417  pool       31,450  test      15,726  SCORED
+   tcp_red_w                    n    1,255,702  pool      753,421  test     376,711  SCORED
+   tcp_syn_f                    n    1,580,016  pool      948,009  test     474,005  SCORED
+   tcp_udp_win_p                n        6,232  pool        3,739  test       1,870  SCORED
+   tcp_w32_w                    n       24,291  pool       14,574  test       7,288  SCORED
+   udp_0                        n          477  pool          286  test         144  SCORED
+   udp_f                        n       93,583  pool       56,149  test      28,075  SCORED
+   udp_reaper_w                 n        1,176  pool          705  test         353  SCORED
+
+SUMMARY
+  NF-UNSW-NB15-v3            n    2,365,424  scored families  10  SCORABLE      cross-family overlap 27.2%
+  NF-ToN-IoT-v3              n   27,520,260  scored families  10  SCORABLE      cross-family overlap 94.3%
+  NF-BoT-IoT-v3              n   16,933,808  scored families   5  SCORABLE      cross-family overlap 100.0%
+  NF-CSE-CIC-IDS2018-v3      n   20,115,529  scored families  15  SCORABLE      cross-family overlap 90.6%
+  CIDDS-001 OpenStack        n   31,287,933  scored families   5  SCORABLE      cross-family overlap 10.3%
+  CIDDS-001 ExternalServer   n      671,241  scored families   3  SCORABLE      cross-family overlap 8.3%
+  LITNET-2020                n   39,603,674  scored families  13  SCORABLE      cross-family overlap 71.1%

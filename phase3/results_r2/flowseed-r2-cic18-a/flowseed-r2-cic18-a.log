@@ -1,0 +1,393 @@
+[{"stream_name":"stdout","time":19.844937056,"data":"08:01:34 env {'dataset': 'NF-CSE-CIC-IDS2018-v3', 'seeds': [0, 1, 2, 3, 4], 'budgets': [50, 100], 'smoke': False, 'cfg': {'d': 32, 'hidden': 256, 'steps': 2000, 'batch': 4096, 'lr': 0.001, 'tau': 1.0, 'corrupt': 0.3, 'm': 16384, 'k': 32, 'c': 1.0, 'km_sample': 1000000, 'km_iters': 20, 'n_sub': 100000, 'eps_sample': 20000, 'pseudo_cap': 200000, 'margin_rounds': 5, 'margin_warm': 10, 'typ_nn': 20, 'typ_cap': 20000}, 'python': '3.13.16', 'kaggle': True, 'torch': '2.11.0+cu130', 'device': 'cuda', 'gpu': 'Tesla T4', 'amendment': 'A7 Round 2 (A5 families, A6 per-family chronological split)'}\n"}
+,{"stream_name":"stdout","time":19.845000105,"data":"08:01:34 downloading NF-CSE-CIC-IDS2018-v3 780113687 bytes\n"}
+,{"stream_name":"stdout","time":169.083134362,"data":"08:04:03 data {'n': 20115529, 'pool': 12069313, 'test': 6034662, 'scored': ['Benign', 'Bot', 'Brute_Force_-Web', 'Brute_Force_-XSS', 'DDOS_attack-HOIC', 'DDOS_attack-LOIC-UDP', 'DDoS_attacks-LOIC-HTTP', 'DoS_attacks-GoldenEye', 'DoS_attacks-Hulk', 'DoS_attacks-SlowHTTPTest', 'DoS_attacks-Slowloris', 'FTP-BruteForce', 'Infilteration', 'SQL_Injection', 'SSH-Bruteforce'], 'load_secs': 149.2}\n"}
+,{"stream_name":"stderr","time":304.192770247,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":523.869048648,"data":"08:09:58 ORACLE 0 hgb seed 0 macroF1 0.6499 secs 208.9 \n"}
+,{"stream_name":"stdout","time":731.869303048,"data":"08:13:26 ORACLE 0 mlp seed 0 macroF1 0.6566 secs 204.3 \n"}
+,{"stream_name":"stdout","time":755.641039862,"data":"08:13:50 TGT 50 hgb seed 0 macroF1 0.1413 secs 21.2 \n"}
+,{"stream_name":"stdout","time":800.373689221,"data":"08:14:34 SSL 50 hgb seed 0 macroF1 0.1439 secs 41.9 \n"}
+,{"stream_name":"stderr","time":800.377262626,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":800.377300175,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":804.442616929,"data":"08:14:38 TGT 50 mlp seed 0 macroF1 0.1189 secs 1.2 \n"}
+,{"stream_name":"stderr","time":804.453862745,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":804.453894138,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":804.54519164,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":804.545228324,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":804.627219207,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":804.627262639,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":804.709441109,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":804.709475426,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":808.763025604,"data":"08:14:43 SSL 50 mlp seed 0 macroF1 0.1192 secs 1.4 \n"}
+,{"stream_name":"stderr","time":822.341854182,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/semi_supervised/_label_propagation.py:231: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":822.341925956,"data":"  probabilities /= normalizer\n"}
+,{"stream_name":"stderr","time":835.031820713,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/semi_supervised/_label_propagation.py:231: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":835.031885596,"data":"  probabilities /= normalizer\n"}
+,{"stream_name":"stderr","time":841.447976733,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/semi_supervised/_label_propagation.py:231: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":841.448033179,"data":"  probabilities /= normalizer\n"}
+,{"stream_name":"stdout","time":843.622972108,"data":"08:15:18 LS 50 knn seed 0 macroF1 0.1221 secs 32.7 \n"}
+,{"stream_name":"stdout","time":1192.681619735,"data":"08:21:07 TABPFN 50 tabpfn seed 0 macroF1 0.1774 secs 345.8 \n"}
+,{"stream_name":"stdout","time":1192.68294743,"data":"INFO: You are downloading 'tabicl-classifier-v2-20260212.ckpt', the latest best-performing version, used in our TabICLv2 paper.\n"}
+,{"stream_name":"stdout","time":1192.682960917,"data":"\n"}
+,{"stream_name":"stdout","time":1192.682965606,"data":"Checkpoint 'tabicl-classifier-v2-20260212.ckpt' not cached.\n"}
+,{"stream_name":"stdout","time":1192.682970151,"data":" Downloading from Hugging Face Hub (jingang/TabICL).\n"}
+,{"stream_name":"stdout","time":1192.682991073,"data":"\n"}
+,{"stream_name":"stdout","time":1522.138472881,"data":"08:26:36 TABICL 50 tabicl seed 0 macroF1 0.1852 secs 326.3 \n"}
+,{"stream_name":"stdout","time":1556.11303697,"data":"08:27:10 TGT 100 hgb seed 0 macroF1 0.1826 secs 30.9 \n"}
+,{"stream_name":"stdout","time":1587.363079093,"data":"08:27:41 SSL 100 hgb seed 0 macroF1 0.1616 secs 28.3 \n"}
+,{"stream_name":"stderr","time":1587.366608975,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":1587.366631384,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":1591.933703859,"data":"08:27:46 TGT 100 mlp seed 0 macroF1 0.0891 secs 1.2 \n"}
+,{"stream_name":"stderr","time":1591.945775969,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":1591.945798843,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":1643.588346209,"data":"08:28:38 SSL 100 mlp seed 0 macroF1 0.1858 secs 47.9 \n"}
+,{"stream_name":"stderr","time":1657.750419165,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/semi_supervised/_label_propagation.py:231: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":1657.750461867,"data":"  probabilities /= normalizer\n"}
+,{"stream_name":"stderr","time":1670.666923228,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/semi_supervised/_label_propagation.py:231: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":1670.666962772,"data":"  probabilities /= normalizer\n"}
+,{"stream_name":"stderr","time":1677.222167621,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/semi_supervised/_label_propagation.py:231: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":1677.222215981,"data":"  probabilities /= normalizer\n"}
+,{"stream_name":"stdout","time":1679.395165167,"data":"08:29:13 LS 100 knn seed 0 macroF1 0.1331 secs 33.7 \n"}
+,{"stream_name":"stdout","time":2054.240317954,"data":"08:35:28 TABPFN 100 tabpfn seed 0 macroF1 0.1782 secs 371.5 \n"}
+,{"stream_name":"stdout","time":2385.799137347,"data":"08:41:00 TABICL 100 tabicl seed 0 macroF1 0.1839 secs 328.3 \n"}
+,{"stream_name":"stdout","time":2559.854298544,"data":"08:43:54 seed 0 S1-S3 done {'rankgauss': 129.5, 's1_train': 26.4, 's1_encode': 1.3, 's2_kmeans': 57.0, 's2_assign': 39.4, 's3_rho': 0.1, 'eps': 47.8} encoder loss 7.443 eps_S 0.9865\n"}
+,{"stream_name":"stdout","time":3296.378772588,"data":"08:56:10 FLOWSEED 50 hgb seed 0 macroF1 0.2765 cov 0.183 thm1 True thm3 True secs 59.8\n"}
+,{"stream_name":"stdout","time":3322.084467767,"data":"08:56:36 FLOWSEED 50 mlp seed 0 macroF1 0.2826 cov 0.183 thm1 True thm3 True secs 23.2\n"}
+,{"stream_name":"stdout","time":3349.114884805,"data":"08:57:03 RANDOM 50 hgb seed 0 macroF1 0.2365 cov 0.183 thm1 True thm3  secs 24.0\n"}
+,{"stream_name":"stdout","time":3382.721534776,"data":"08:57:37 RANDOM 50 mlp seed 0 macroF1 0.2368 cov 0.183 thm1 True thm3  secs 30.8\n"}
+,{"stream_name":"stdout","time":3442.391007747,"data":"08:58:36 MARGIN 50 hgb seed 0 macroF1 0.2674 cov 0.15 thm1 True thm3  secs 63.7\n"}
+,{"stream_name":"stdout","time":3471.177996529,"data":"08:59:05 MARGIN 50 mlp seed 0 macroF1 0.2796 cov 0.15 thm1 True thm3  secs 32.9\n"}
+,{"stream_name":"stdout","time":3483.876404279,"data":"08:59:18 KCENTER 50 hgb seed 0 macroF1 0.0797 cov 0.09 thm1 True thm3  secs 16.3\n"}
+,{"stream_name":"stdout","time":3503.049970428,"data":"08:59:37 KCENTER 50 mlp seed 0 macroF1 0.1665 cov 0.09 thm1 True thm3  secs 22.7\n"}
+,{"stream_name":"stdout","time":3592.613991543,"data":"09:01:07 TYPICLUST 50 hgb seed 0 macroF1 0.2494 cov 0.211 thm1 True thm3  secs 94.1\n"}
+,{"stream_name":"stdout","time":3628.527964691,"data":"09:01:43 TYPICLUST 50 mlp seed 0 macroF1 0.2456 cov 0.211 thm1 True thm3  secs 40.9\n"}
+,{"stream_name":"stdout","time":3687.156330589,"data":"09:02:41 PROBCOVER 50 hgb seed 0 macroF1 0.1679 cov 0.21 thm1 True thm3  secs 328.6\n"}
+,{"stream_name":"stdout","time":3714.785089549,"data":"09:03:09 PROBCOVER 50 mlp seed 0 macroF1 0.2537 cov 0.21 thm1 True thm3  secs 297.8\n"}
+,{"stream_name":"stdout","time":3763.843667617,"data":"09:03:58 MAXHERDING 50 hgb seed 0 macroF1 0.2122 cov 0.216 thm1 True thm3  secs 425.9\n"}
+,{"stream_name":"stdout","time":3793.963434174,"data":"09:04:28 MAXHERDING 50 mlp seed 0 macroF1 0.2674 cov 0.216 thm1 True thm3  secs 406.9\n"}
+,{"stream_name":"stdout","time":3879.171507621,"data":"09:05:53 FLOWSEED 100 hgb seed 0 macroF1 0.2508 cov 0.263 thm1 True thm3 True secs 48.9\n"}
+,{"stream_name":"stdout","time":3904.90247327,"data":"09:06:19 FLOWSEED 100 mlp seed 0 macroF1 0.2868 cov 0.263 thm1 True thm3 True secs 23.7\n"}
+,{"stream_name":"stdout","time":3950.498526901,"data":"09:07:05 RANDOM 100 hgb seed 0 macroF1 0.3528 cov 0.265 thm1 True thm3  secs 42.4\n"}
+,{"stream_name":"stdout","time":3983.422827146,"data":"09:07:37 RANDOM 100 mlp seed 0 macroF1 0.3649 cov 0.265 thm1 True thm3  secs 30.5\n"}
+,{"stream_name":"stdout","time":4075.202120523,"data":"09:09:09 MARGIN 100 hgb seed 0 macroF1 0.2815 cov 0.17 thm1 True thm3  secs 108.8\n"}
+,{"stream_name":"stdout","time":4108.060859193,"data":"09:09:42 MARGIN 100 mlp seed 0 macroF1 0.2903 cov 0.17 thm1 True thm3  secs 50.4\n"}
+,{"stream_name":"stdout","time":4186.165849418,"data":"09:11:00 KCENTER 100 hgb seed 0 macroF1 0.0904 cov 0.132 thm1 True thm3  secs 81.6\n"}
+,{"stream_name":"stdout","time":4209.190083941,"data":"09:11:23 KCENTER 100 mlp seed 0 macroF1 0.1764 cov 0.132 thm1 True thm3  secs 27.0\n"}
+,{"stream_name":"stdout","time":4308.649730844,"data":"09:13:03 TYPICLUST 100 hgb seed 0 macroF1 0.3292 cov 0.292 thm1 True thm3  secs 110.0\n"}
+,{"stream_name":"stdout","time":4346.148442878,"data":"09:13:40 TYPICLUST 100 mlp seed 0 macroF1 0.3179 cov 0.292 thm1 True thm3  secs 48.9\n"}
+,{"stream_name":"stdout","time":4369.841541292,"data":"09:14:04 PROBCOVER 100 hgb seed 0 macroF1 0.2613 cov 0.299 thm1 True thm3  secs 293.4\n"}
+,{"stream_name":"stdout","time":4397.773146529,"data":"09:14:32 PROBCOVER 100 mlp seed 0 macroF1 0.2258 cov 0.299 thm1 True thm3  secs 298.1\n"}
+,{"stream_name":"stdout","time":4470.092713795,"data":"09:15:44 MAXHERDING 100 hgb seed 0 macroF1 0.2384 cov 0.304 thm1 True thm3  secs 449.0\n"}
+,{"stream_name":"stdout","time":4499.737258545,"data":"09:16:14 MAXHERDING 100 mlp seed 0 macroF1 0.2295 cov 0.304 thm1 True thm3  secs 406.8\n"}
+,{"stream_name":"stdout","time":4499.859088327,"data":"09:16:14 seed 0 total secs 4194.3\n"}
+,{"stream_name":"stdout","time":4695.434426818,"data":"09:19:29 ORACLE 0 hgb seed 1 macroF1 0.6619 secs 186.1 \n"}
+,{"stream_name":"stdout","time":4863.030991324,"data":"09:22:17 ORACLE 0 mlp seed 1 macroF1 0.6598 secs 163.9 \n"}
+,{"stream_name":"stdout","time":4897.257518048,"data":"09:22:51 TGT 50 hgb seed 1 macroF1 0.2127 secs 31.6 early stopping off (family with 1 labelled row)\n"}
+,{"stream_name":"stdout","time":4965.556008599,"data":"09:24:00 SSL 50 hgb seed 1 macroF1 0.2214 secs 65.7 early stopping off (family with 1 labelled row)\n"}
+,{"stream_name":"stderr","time":4965.559119297,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":4965.559145604,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4965.657098972,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (40) reached and the optimization hasn't converged yet.\n"}
+,{"stream_name":"stderr","time":4965.657119047,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":4970.457975899,"data":"09:24:04 TGT 50 mlp seed 1 macroF1 0.2198 secs 1.2 early stopping off (family with 1 labelled row)\n"}
+,{"stream_name":"stderr","time":4970.469180708,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":4970.469211057,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4970.561167095,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (40) reached and the optimization hasn't converged yet.\n"}
+,{"stream_name":"stderr","time":4970.561240019,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":5034.67271193,"data":"09:25:09 SSL 50 mlp seed 1 macroF1 0.2159 secs 60.9 early stopping off (family with 1 labelled row)\n"}
+,{"stream_name":"stderr","time":5048.445440648,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/semi_supervised/_label_propagation.py:231: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":5048.445481998,"data":"  probabilities /= normalizer\n"}
+,{"stream_name":"stderr","time":5061.064562668,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/semi_supervised/_label_propagation.py:231: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":5061.064605749,"data":"  probabilities /= normalizer\n"}
+,{"stream_name":"stderr","time":5067.383020095,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/semi_supervised/_label_propagation.py:231: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":5067.383061026,"data":"  probabilities /= normalizer\n"}
+,{"stream_name":"stdout","time":5069.389539414,"data":"09:25:43 LS 50 knn seed 1 macroF1 0.1969 secs 32.7 \n"}
+,{"stream_name":"stdout","time":5423.892789939,"data":"09:31:38 TABPFN 50 tabpfn seed 1 macroF1 0.2491 secs 351.2 \n"}
+,{"stream_name":"stdout","time":5750.22354156,"data":"09:37:04 TABICL 50 tabicl seed 1 macroF1 0.222 secs 323.0 \n"}
+,{"stream_name":"stdout","time":5805.899020139,"data":"09:38:00 TGT 100 hgb seed 1 macroF1 0.3833 secs 52.7 early stopping off (family with 1 labelled row)\n"}
+,{"stream_name":"stdout","time":5884.054363755,"data":"09:39:18 SSL 100 hgb seed 1 macroF1 0.3946 secs 75.3 early stopping off (family with 1 labelled row)\n"}
+,{"stream_name":"stderr","time":5884.057745545,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":5884.05777436,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":5884.175723729,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (40) reached and the optimization hasn't converged yet.\n"}
+,{"stream_name":"stderr","time":5884.17575613,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":5889.064934812,"data":"09:39:23 TGT 100 mlp seed 1 macroF1 0.3585 secs 1.3 early stopping off (family with 1 labelled row)\n"}
+,{"stream_name":"stderr","time":5889.077567944,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":5889.077610453,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":5889.195961695,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (40) reached and the optimization hasn't converged yet.\n"}
+,{"stream_name":"stderr","time":5889.195987134,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":5973.146202941,"data":"09:40:47 SSL 100 mlp seed 1 macroF1 0.3518 secs 80.6 early stopping off (family with 1 labelled row)\n"}
+,{"stream_name":"stderr","time":5987.52838166,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/semi_supervised/_label_propagation.py:231: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":5987.528430733,"data":"  probabilities /= normalizer\n"}
+,{"stream_name":"stderr","time":6000.536885392,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/semi_supervised/_label_propagation.py:231: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":6000.536936333,"data":"  probabilities /= normalizer\n"}
+,{"stream_name":"stderr","time":6006.936057738,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/semi_supervised/_label_propagation.py:231: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":6006.936100585,"data":"  probabilities /= normalizer\n"}
+,{"stream_name":"stdout","time":6009.049847743,"data":"09:41:23 LS 100 knn seed 1 macroF1 0.2188 secs 33.8 \n"}
+,{"stream_name":"stdout","time":6383.205167214,"data":"09:47:37 TABPFN 100 tabpfn seed 1 macroF1 0.4104 secs 370.8 \n"}
+,{"stream_name":"stdout","time":6712.375400859,"data":"09:53:06 TABICL 100 tabicl seed 1 macroF1 0.3877 secs 325.8 \n"}
+,{"stream_name":"stdout","time":6880.244911437,"data":"09:55:54 seed 1 S1-S3 done {'rankgauss': 129.5, 's1_train': 20.3, 's1_encode': 1.3, 's2_kmeans': 56.9, 's2_assign': 39.4, 's3_rho': 0.0, 'eps': 47.8} encoder loss 7.44 eps_S 0.9706\n"}
+,{"stream_name":"stdout","time":7583.709128189,"data":"10:07:38 FLOWSEED 50 hgb seed 1 macroF1 0.1845 cov 0.134 thm1 True thm3 True secs 28.7\n"}
+,{"stream_name":"stdout","time":7612.324571368,"data":"10:08:06 FLOWSEED 50 mlp seed 1 macroF1 0.1858 cov 0.134 thm1 True thm3 True secs 26.0\n"}
+,{"stream_name":"stdout","time":7667.887246973,"data":"10:09:02 RANDOM 50 hgb seed 1 macroF1 0.1718 cov 0.138 thm1 True thm3  secs 52.6\n"}
+,{"stream_name":"stdout","time":7692.688962782,"data":"10:09:27 RANDOM 50 mlp seed 1 macroF1 0.1561 cov 0.138 thm1 True thm3  secs 22.1\n"}
+,{"stream_name":"stdout","time":7778.953731289,"data":"10:10:53 MARGIN 50 hgb seed 1 macroF1 0.25 cov 0.184 thm1 True thm3  secs 88.3\n"}
+,{"stream_name":"stdout","time":7808.63208148,"data":"10:11:23 MARGIN 50 mlp seed 1 macroF1 0.2225 cov 0.184 thm1 True thm3  secs 32.0\n"}
+,{"stream_name":"stdout","time":7860.120970228,"data":"10:12:14 KCENTER 50 hgb seed 1 macroF1 0.194 cov 0.065 thm1 True thm3  secs 55.2\n"}
+,{"stream_name":"stdout","time":7883.519886176,"data":"10:12:38 KCENTER 50 mlp seed 1 macroF1 0.1474 cov 0.065 thm1 True thm3  secs 27.0\n"}
+,{"stream_name":"stdout","time":7909.827525721,"data":"10:13:04 TYPICLUST 50 hgb seed 1 macroF1 0.1951 cov 0.151 thm1 True thm3  secs 31.4\n"}
+,{"stream_name":"stdout","time":7935.567892152,"data":"10:13:30 TYPICLUST 50 mlp seed 1 macroF1 0.1544 cov 0.151 thm1 True thm3  secs 30.5\n"}
+,{"stream_name":"stdout","time":7953.895256637,"data":"10:13:48 PROBCOVER 50 hgb seed 1 macroF1 0.2254 cov 0.21 thm1 True thm3  secs 288.1\n"}
+,{"stream_name":"stdout","time":7983.354342648,"data":"10:14:17 PROBCOVER 50 mlp seed 1 macroF1 0.2719 cov 0.21 thm1 True thm3  secs 299.0\n"}
+,{"stream_name":"stdout","time":8034.008269142,"data":"10:15:08 MAXHERDING 50 hgb seed 1 macroF1 0.2065 cov 0.213 thm1 True thm3  secs 427.6\n"}
+,{"stream_name":"stdout","time":8063.330234232,"data":"10:15:37 MAXHERDING 50 mlp seed 1 macroF1 0.279 cov 0.213 thm1 True thm3  secs 406.3\n"}
+,{"stream_name":"stdout","time":8176.920738867,"data":"10:17:31 FLOWSEED 100 hgb seed 1 macroF1 0.2611 cov 0.236 thm1 True thm3 True secs 75.8\n"}
+,{"stream_name":"stdout","time":8209.263781572,"data":"10:18:03 FLOWSEED 100 mlp seed 1 macroF1 0.2588 cov 0.236 thm1 True thm3 True secs 30.0\n"}
+,{"stream_name":"stdout","time":8304.770184658,"data":"10:19:39 RANDOM 100 hgb seed 1 macroF1 0.3026 cov 0.231 thm1 True thm3  secs 92.1\n"}
+,{"stream_name":"stdout","time":8388.440383314,"data":"10:21:02 RANDOM 100 mlp seed 1 macroF1 0.3066 cov 0.231 thm1 True thm3  secs 81.3\n"}
+,{"stream_name":"stdout","time":8423.619719358,"data":"10:21:38 MARGIN 100 hgb seed 1 macroF1 0.2174 cov 0.202 thm1 True thm3  secs 53.2\n"}
+,{"stream_name":"stdout","time":8453.87562427,"data":"10:22:08 MARGIN 100 mlp seed 1 macroF1 0.2724 cov 0.202 thm1 True thm3  secs 48.9\n"}
+,{"stream_name":"stdout","time":8481.405397922,"data":"10:22:35 KCENTER 100 hgb seed 1 macroF1 0.2624 cov 0.168 thm1 True thm3  secs 30.9\n"}
+,{"stream_name":"stdout","time":8504.446542786,"data":"10:22:58 KCENTER 100 mlp seed 1 macroF1 0.2169 cov 0.168 thm1 True thm3  secs 27.0\n"}
+,{"stream_name":"stdout","time":8568.704286551,"data":"10:24:03 TYPICLUST 100 hgb seed 1 macroF1 0.2877 cov 0.272 thm1 True thm3  secs 74.7\n"}
+,{"stream_name":"stdout","time":8624.255656842,"data":"10:24:58 TYPICLUST 100 mlp seed 1 macroF1 0.3057 cov 0.272 thm1 True thm3  secs 66.7\n"}
+,{"stream_name":"stdout","time":8707.092023892,"data":"10:26:21 PROBCOVER 100 hgb seed 1 macroF1 0.2643 cov 0.297 thm1 True thm3  secs 352.2\n"}
+,{"stream_name":"stdout","time":8739.127975348,"data":"10:26:53 PROBCOVER 100 mlp seed 1 macroF1 0.2224 cov 0.297 thm1 True thm3  secs 302.1\n"}
+,{"stream_name":"stdout","time":8818.500975922,"data":"10:28:13 MAXHERDING 100 hgb seed 1 macroF1 0.328 cov 0.302 thm1 True thm3  secs 456.2\n"}
+,{"stream_name":"stdout","time":8843.099547063,"data":"10:28:37 MAXHERDING 100 mlp seed 1 macroF1 0.2894 cov 0.302 thm1 True thm3  secs 401.8\n"}
+,{"stream_name":"stdout","time":8843.226189807,"data":"10:28:37 seed 1 total secs 4343.4\n"}
+,{"stream_name":"stdout","time":9043.757367138,"data":"10:31:58 ORACLE 0 hgb seed 2 macroF1 0.6501 secs 191.4 \n"}
+,{"stream_name":"stdout","time":9158.354151239,"data":"10:33:52 ORACLE 0 mlp seed 2 macroF1 0.6587 secs 111.1 \n"}
+,{"stream_name":"stdout","time":9185.094312138,"data":"10:34:19 TGT 50 hgb seed 2 macroF1 0.1611 secs 24.1 early stopping off (family with 1 labelled row)\n"}
+,{"stream_name":"stdout","time":9231.301783618,"data":"10:35:05 SSL 50 hgb seed 2 macroF1 0.1344 secs 43.5 early stopping off (family with 1 labelled row)\n"}
+,{"stream_name":"stderr","time":9231.3047674,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":9231.304791878,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":9231.422707557,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (40) reached and the optimization hasn't converged yet.\n"}
+,{"stream_name":"stderr","time":9231.422764683,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":9236.023343652,"data":"10:35:10 TGT 50 mlp seed 2 macroF1 0.1852 secs 1.3 early stopping off (family with 1 labelled row)\n"}
+,{"stream_name":"stderr","time":9236.034563455,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":9236.034596206,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":9236.122697909,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (40) reached and the optimization hasn't converged yet.\n"}
+,{"stream_name":"stderr","time":9236.122724562,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":9257.183668349,"data":"10:35:31 SSL 50 mlp seed 2 macroF1 0.0868 secs 17.5 early stopping off (family with 1 labelled row)\n"}
+,{"stream_name":"stderr","time":9270.634807148,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/semi_supervised/_label_propagation.py:231: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":9270.63485743,"data":"  probabilities /= normalizer\n"}
+,{"stream_name":"stderr","time":9283.338664522,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/semi_supervised/_label_propagation.py:231: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":9283.338731782,"data":"  probabilities /= normalizer\n"}
+,{"stream_name":"stderr","time":9289.595813711,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/semi_supervised/_label_propagation.py:231: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":9289.595859306,"data":"  probabilities /= normalizer\n"}
+,{"stream_name":"stdout","time":9291.557469195,"data":"10:36:06 LS 50 knn seed 2 macroF1 0.1086 secs 32.4 \n"}
+,{"stream_name":"stdout","time":9646.087245591,"data":"10:42:00 TABPFN 50 tabpfn seed 2 macroF1 0.1582 secs 351.3 \n"}
+,{"stream_name":"stdout","time":9971.224567672,"data":"10:47:25 TABICL 50 tabicl seed 2 macroF1 0.1926 secs 322.0 \n"}
+,{"stream_name":"stdout","time":10010.389742373,"data":"10:48:04 TGT 100 hgb seed 2 macroF1 0.1899 secs 36.2 early stopping off (family with 1 labelled row)\n"}
+,{"stream_name":"stdout","time":10072.796958401,"data":"10:49:07 SSL 100 hgb seed 2 macroF1 0.1866 secs 59.7 early stopping off (family with 1 labelled row)\n"}
+,{"stream_name":"stderr","time":10072.800283741,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":10072.800319332,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10072.913713125,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (40) reached and the optimization hasn't converged yet.\n"}
+,{"stream_name":"stderr","time":10072.913757404,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":10077.784531679,"data":"10:49:12 TGT 100 mlp seed 2 macroF1 0.1713 secs 1.3 early stopping off (family with 1 labelled row)\n"}
+,{"stream_name":"stderr","time":10077.795367822,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":10077.795413586,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10077.909707586,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (40) reached and the optimization hasn't converged yet.\n"}
+,{"stream_name":"stderr","time":10077.909820921,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":10109.892782745,"data":"10:49:44 SSL 100 mlp seed 2 macroF1 0.0861 secs 28.5 early stopping off (family with 1 labelled row)\n"}
+,{"stream_name":"stderr","time":10123.613720997,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/semi_supervised/_label_propagation.py:231: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":10123.613762754,"data":"  probabilities /= normalizer\n"}
+,{"stream_name":"stderr","time":10136.349605332,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/semi_supervised/_label_propagation.py:231: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":10136.349661726,"data":"  probabilities /= normalizer\n"}
+,{"stream_name":"stderr","time":10142.746725662,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/semi_supervised/_label_propagation.py:231: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":10142.746771143,"data":"  probabilities /= normalizer\n"}
+,{"stream_name":"stdout","time":10144.805259637,"data":"10:50:19 LS 100 knn seed 2 macroF1 0.1247 secs 32.9 \n"}
+,{"stream_name":"stdout","time":10519.54837435,"data":"10:56:34 TABPFN 100 tabpfn seed 2 macroF1 0.1737 secs 371.5 \n"}
+,{"stream_name":"stdout","time":10847.767847682,"data":"11:02:02 TABICL 100 tabicl seed 2 macroF1 0.2134 secs 325.0 \n"}
+,{"stream_name":"stdout","time":11015.939251718,"data":"11:04:50 seed 2 S1-S3 done {'rankgauss': 129.5, 's1_train': 20.4, 's1_encode': 1.3, 's2_kmeans': 57.0, 's2_assign': 39.5, 's3_rho': 0.0, 'eps': 47.8} encoder loss 7.445 eps_S 0.9536\n"}
+,{"stream_name":"stdout","time":11720.792386876,"data":"11:16:35 FLOWSEED 50 hgb seed 2 macroF1 0.169 cov 0.115 thm1 True thm3 True secs 30.8\n"}
+,{"stream_name":"stdout","time":11745.128710885,"data":"11:16:59 FLOWSEED 50 mlp seed 2 macroF1 0.1574 cov 0.115 thm1 True thm3 True secs 21.7\n"}
+,{"stream_name":"stdout","time":11809.561946663,"data":"11:18:04 RANDOM 50 hgb seed 2 macroF1 0.3129 cov 0.181 thm1 True thm3  secs 61.6\n"}
+,{"stream_name":"stdout","time":11868.634547081,"data":"11:19:03 RANDOM 50 mlp seed 2 macroF1 0.2751 cov 0.181 thm1 True thm3  secs 56.4\n"}
+,{"stream_name":"stdout","time":11904.532207625,"data":"11:19:39 MARGIN 50 hgb seed 2 macroF1 0.2299 cov 0.133 thm1 True thm3  secs 38.1\n"}
+,{"stream_name":"stdout","time":11932.418237772,"data":"11:20:06 MARGIN 50 mlp seed 2 macroF1 0.2178 cov 0.133 thm1 True thm3  secs 29.7\n"}
+,{"stream_name":"stdout","time":11994.725702442,"data":"11:21:09 KCENTER 50 hgb seed 2 macroF1 0.1277 cov 0.126 thm1 True thm3  secs 65.8\n"}
+,{"stream_name":"stdout","time":12020.84712813,"data":"11:21:35 KCENTER 50 mlp seed 2 macroF1 0.1321 cov 0.126 thm1 True thm3  secs 29.7\n"}
+,{"stream_name":"stdout","time":12046.430033704,"data":"11:22:00 TYPICLUST 50 hgb seed 2 macroF1 0.2234 cov 0.204 thm1 True thm3  secs 30.0\n"}
+,{"stream_name":"stdout","time":12075.739064362,"data":"11:22:30 TYPICLUST 50 mlp seed 2 macroF1 0.2275 cov 0.204 thm1 True thm3  secs 34.1\n"}
+,{"stream_name":"stdout","time":12129.433057893,"data":"11:23:23 PROBCOVER 50 hgb seed 2 macroF1 0.2088 cov 0.208 thm1 True thm3  secs 323.5\n"}
+,{"stream_name":"stdout","time":12159.91585631,"data":"11:23:54 PROBCOVER 50 mlp seed 2 macroF1 0.2616 cov 0.208 thm1 True thm3  secs 300.5\n"}
+,{"stream_name":"stdout","time":12225.009418439,"data":"11:24:59 MAXHERDING 50 hgb seed 2 macroF1 0.2009 cov 0.206 thm1 True thm3  secs 441.8\n"}
+,{"stream_name":"stdout","time":12266.90616458,"data":"11:25:41 MAXHERDING 50 mlp seed 2 macroF1 0.2513 cov 0.206 thm1 True thm3  secs 419.0\n"}
+,{"stream_name":"stdout","time":12363.278377857,"data":"11:27:17 FLOWSEED 100 hgb seed 2 macroF1 0.2864 cov 0.219 thm1 True thm3 True secs 63.0\n"}
+,{"stream_name":"stdout","time":12399.154903851,"data":"11:27:53 FLOWSEED 100 mlp seed 2 macroF1 0.2526 cov 0.219 thm1 True thm3 True secs 33.5\n"}
+,{"stream_name":"stdout","time":12512.638853234,"data":"11:29:47 RANDOM 100 hgb seed 2 macroF1 0.3651 cov 0.271 thm1 True thm3  secs 110.4\n"}
+,{"stream_name":"stdout","time":12568.923303972,"data":"11:30:43 RANDOM 100 mlp seed 2 macroF1 0.3572 cov 0.271 thm1 True thm3  secs 54.2\n"}
+,{"stream_name":"stdout","time":12628.1912677,"data":"11:31:42 MARGIN 100 hgb seed 2 macroF1 0.2582 cov 0.173 thm1 True thm3  secs 72.8\n"}
+,{"stream_name":"stdout","time":12693.535767888,"data":"11:32:48 MARGIN 100 mlp seed 2 macroF1 0.247 cov 0.173 thm1 True thm3  secs 80.0\n"}
+,{"stream_name":"stdout","time":12766.273147456,"data":"11:34:00 KCENTER 100 hgb seed 2 macroF1 0.2285 cov 0.148 thm1 True thm3  secs 75.9\n"}
+,{"stream_name":"stdout","time":12802.174101358,"data":"11:34:36 KCENTER 100 mlp seed 2 macroF1 0.2418 cov 0.148 thm1 True thm3  secs 39.9\n"}
+,{"stream_name":"stdout","time":12836.173910119,"data":"11:35:10 TYPICLUST 100 hgb seed 2 macroF1 0.3284 cov 0.297 thm1 True thm3  secs 44.4\n"}
+,{"stream_name":"stdout","time":12875.046919694,"data":"11:35:49 TYPICLUST 100 mlp seed 2 macroF1 0.3251 cov 0.297 thm1 True thm3  secs 49.9\n"}
+,{"stream_name":"stdout","time":12915.838745119,"data":"11:36:30 PROBCOVER 100 hgb seed 2 macroF1 0.2627 cov 0.291 thm1 True thm3  secs 310.3\n"}
+,{"stream_name":"stdout","time":12974.755332589,"data":"11:37:29 PROBCOVER 100 mlp seed 2 macroF1 0.244 cov 0.291 thm1 True thm3  secs 329.0\n"}
+,{"stream_name":"stdout","time":13051.054701041,"data":"11:38:45 MAXHERDING 100 hgb seed 2 macroF1 0.2543 cov 0.292 thm1 True thm3  secs 452.8\n"}
+,{"stream_name":"stdout","time":13131.719199267,"data":"11:40:06 MAXHERDING 100 mlp seed 2 macroF1 0.242 cov 0.292 thm1 True thm3  secs 458.4\n"}
+,{"stream_name":"stdout","time":13131.840777683,"data":"11:40:06 seed 2 total secs 4288.6\n"}
+,{"stream_name":"stdout","time":13335.197415526,"data":"11:43:29 ORACLE 0 hgb seed 3 macroF1 0.6523 secs 193.9 \n"}
+,{"stream_name":"stdout","time":13444.813405142,"data":"11:45:19 ORACLE 0 mlp seed 3 macroF1 0.6598 secs 105.9 \n"}
+,{"stream_name":"stdout","time":13479.758983599,"data":"11:45:54 TGT 50 hgb seed 3 macroF1 0.1707 secs 32.3 early stopping off (family with 1 labelled row)\n"}
+,{"stream_name":"stdout","time":13542.578116439,"data":"11:46:57 SSL 50 hgb seed 3 macroF1 0.1584 secs 60.1 early stopping off (family with 1 labelled row)\n"}
+,{"stream_name":"stderr","time":13542.581351012,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":13542.581389494,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":13542.670526084,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (40) reached and the optimization hasn't converged yet.\n"}
+,{"stream_name":"stderr","time":13542.670561148,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":13547.394572707,"data":"11:47:01 TGT 50 mlp seed 3 macroF1 0.1941 secs 1.2 early stopping off (family with 1 labelled row)\n"}
+,{"stream_name":"stderr","time":13547.405483568,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":13547.405511098,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":13547.494355671,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (40) reached and the optimization hasn't converged yet.\n"}
+,{"stream_name":"stderr","time":13547.494410331,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":13590.835167626,"data":"11:47:45 SSL 50 mlp seed 3 macroF1 0.0621 secs 39.8 early stopping off (family with 1 labelled row)\n"}
+,{"stream_name":"stderr","time":13604.427309382,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/semi_supervised/_label_propagation.py:231: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":13604.427361819,"data":"  probabilities /= normalizer\n"}
+,{"stream_name":"stderr","time":13616.821656388,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/semi_supervised/_label_propagation.py:231: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":13616.821709138,"data":"  probabilities /= normalizer\n"}
+,{"stream_name":"stderr","time":13622.999672358,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/semi_supervised/_label_propagation.py:231: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":13622.999721231,"data":"  probabilities /= normalizer\n"}
+,{"stream_name":"stdout","time":13625.077165498,"data":"11:48:19 LS 50 knn seed 3 macroF1 0.1624 secs 32.2 \n"}
+,{"stream_name":"stdout","time":13979.200953637,"data":"11:54:13 TABPFN 50 tabpfn seed 3 macroF1 0.2069 secs 350.9 \n"}
+,{"stream_name":"stdout","time":14305.406891677,"data":"11:59:39 TABICL 50 tabicl seed 3 macroF1 0.1599 secs 323.0 \n"}
+,{"stream_name":"stdout","time":14356.551709419,"data":"12:00:31 TGT 100 hgb seed 3 macroF1 0.2654 secs 48.2 early stopping off (family with 1 labelled row)\n"}
+,{"stream_name":"stdout","time":14445.896686259,"data":"12:02:00 SSL 100 hgb seed 3 macroF1 0.2584 secs 86.4 early stopping off (family with 1 labelled row)\n"}
+,{"stream_name":"stderr","time":14445.899879348,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":14445.89990399,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":14446.015505471,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (40) reached and the optimization hasn't converged yet.\n"}
+,{"stream_name":"stderr","time":14446.015557245,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":14450.6622485,"data":"12:02:05 TGT 100 mlp seed 3 macroF1 0.188 secs 1.3 early stopping off (family with 1 labelled row)\n"}
+,{"stream_name":"stderr","time":14450.674078097,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":14450.674104274,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":14450.785905018,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (40) reached and the optimization hasn't converged yet.\n"}
+,{"stream_name":"stderr","time":14450.785924959,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":14509.410232806,"data":"12:03:03 SSL 100 mlp seed 3 macroF1 0.2429 secs 55.0 early stopping off (family with 1 labelled row)\n"}
+,{"stream_name":"stderr","time":14523.380059984,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/semi_supervised/_label_propagation.py:231: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":14523.380120901,"data":"  probabilities /= normalizer\n"}
+,{"stream_name":"stderr","time":14535.965505591,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/semi_supervised/_label_propagation.py:231: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":14535.965560981,"data":"  probabilities /= normalizer\n"}
+,{"stream_name":"stderr","time":14542.303502615,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/semi_supervised/_label_propagation.py:231: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":14542.303545821,"data":"  probabilities /= normalizer\n"}
+,{"stream_name":"stdout","time":14544.49430655,"data":"12:03:38 LS 100 knn seed 3 macroF1 0.1821 secs 32.9 \n"}
+,{"stream_name":"stdout","time":14918.449400308,"data":"12:09:52 TABPFN 100 tabpfn seed 3 macroF1 0.3033 secs 370.7 \n"}
+,{"stream_name":"stdout","time":15248.535895369,"data":"12:15:23 TABICL 100 tabicl seed 3 macroF1 0.2799 secs 326.7 \n"}
+,{"stream_name":"stdout","time":15416.456808121,"data":"12:18:10 seed 3 S1-S3 done {'rankgauss': 129.5, 's1_train': 20.3, 's1_encode': 1.3, 's2_kmeans': 56.9, 's2_assign': 39.5, 's3_rho': 0.0, 'eps': 47.8} encoder loss 7.448 eps_S 0.9707\n"}
+,{"stream_name":"stdout","time":16133.621294458,"data":"12:30:08 FLOWSEED 50 hgb seed 3 macroF1 0.2449 cov 0.146 thm1 True thm3 True secs 43.2\n"}
+,{"stream_name":"stdout","time":16160.851841619,"data":"12:30:35 FLOWSEED 50 mlp seed 3 macroF1 0.2589 cov 0.146 thm1 True thm3 True secs 24.7\n"}
+,{"stream_name":"stdout","time":16175.245138948,"data":"12:30:49 RANDOM 50 hgb seed 3 macroF1 0.1281 cov 0.147 thm1 True thm3  secs 11.9\n"}
+,{"stream_name":"stdout","time":16198.88891985,"data":"12:31:13 RANDOM 50 mlp seed 3 macroF1 0.1239 cov 0.147 thm1 True thm3  secs 20.9\n"}
+,{"stream_name":"stdout","time":16271.702408966,"data":"12:32:26 MARGIN 50 hgb seed 3 macroF1 0.2695 cov 0.166 thm1 True thm3  secs 74.3\n"}
+,{"stream_name":"stdout","time":16293.22167147,"data":"12:32:47 MARGIN 50 mlp seed 3 macroF1 0.1561 cov 0.166 thm1 True thm3  secs 23.2\n"}
+,{"stream_name":"stdout","time":16337.22061278,"data":"12:33:31 KCENTER 50 hgb seed 3 macroF1 0.097 cov 0.136 thm1 True thm3  secs 47.2\n"}
+,{"stream_name":"stdout","time":16374.289313224,"data":"12:34:08 KCENTER 50 mlp seed 3 macroF1 0.1356 cov 0.136 thm1 True thm3  secs 40.7\n"}
+,{"stream_name":"stdout","time":16415.84372121,"data":"12:34:50 TYPICLUST 50 hgb seed 3 macroF1 0.238 cov 0.14 thm1 True thm3  secs 46.5\n"}
+,{"stream_name":"stdout","time":16443.525107837,"data":"12:35:18 TYPICLUST 50 mlp seed 3 macroF1 0.2375 cov 0.14 thm1 True thm3  secs 32.5\n"}
+,{"stream_name":"stdout","time":16511.985269829,"data":"12:36:26 PROBCOVER 50 hgb seed 3 macroF1 0.222 cov 0.209 thm1 True thm3  secs 338.2\n"}
+,{"stream_name":"stdout","time":16541.528045544,"data":"12:36:56 PROBCOVER 50 mlp seed 3 macroF1 0.2716 cov 0.209 thm1 True thm3  secs 299.4\n"}
+,{"stream_name":"stdout","time":16612.892397846,"data":"12:38:07 MAXHERDING 50 hgb seed 3 macroF1 0.2162 cov 0.207 thm1 True thm3  secs 447.8\n"}
+,{"stream_name":"stdout","time":16647.869837638,"data":"12:38:42 MAXHERDING 50 mlp seed 3 macroF1 0.2748 cov 0.207 thm1 True thm3  secs 412.0\n"}
+,{"stream_name":"stdout","time":16701.094973816,"data":"12:39:35 FLOWSEED 100 hgb seed 3 macroF1 0.2986 cov 0.255 thm1 True thm3 True secs 22.3\n"}
+,{"stream_name":"stdout","time":16732.257656198,"data":"12:40:06 FLOWSEED 100 mlp seed 3 macroF1 0.3001 cov 0.255 thm1 True thm3 True secs 28.8\n"}
+,{"stream_name":"stdout","time":16771.564253209,"data":"12:40:46 RANDOM 100 hgb seed 3 macroF1 0.3042 cov 0.252 thm1 True thm3  secs 36.1\n"}
+,{"stream_name":"stdout","time":16822.218861858,"data":"12:41:36 RANDOM 100 mlp seed 3 macroF1 0.3009 cov 0.252 thm1 True thm3  secs 48.4\n"}
+,{"stream_name":"stdout","time":16868.707983055,"data":"12:42:23 MARGIN 100 hgb seed 3 macroF1 0.1933 cov 0.201 thm1 True thm3  secs 57.7\n"}
+,{"stream_name":"stdout","time":16939.686714527,"data":"12:43:34 MARGIN 100 mlp seed 3 macroF1 0.1854 cov 0.201 thm1 True thm3  secs 83.1\n"}
+,{"stream_name":"stdout","time":17021.595971588,"data":"12:44:56 KCENTER 100 hgb seed 3 macroF1 0.1577 cov 0.193 thm1 True thm3  secs 85.0\n"}
+,{"stream_name":"stdout","time":17058.123406206,"data":"12:45:32 KCENTER 100 mlp seed 3 macroF1 0.2145 cov 0.193 thm1 True thm3  secs 40.4\n"}
+,{"stream_name":"stdout","time":17136.364384148,"data":"12:46:50 TYPICLUST 100 hgb seed 3 macroF1 0.3208 cov 0.294 thm1 True thm3  secs 88.8\n"}
+,{"stream_name":"stdout","time":17176.577412552,"data":"12:47:31 TYPICLUST 100 mlp seed 3 macroF1 0.2937 cov 0.294 thm1 True thm3  secs 51.4\n"}
+,{"stream_name":"stdout","time":17256.54277017,"data":"12:48:51 PROBCOVER 100 hgb seed 3 macroF1 0.2874 cov 0.295 thm1 True thm3  secs 349.7\n"}
+,{"stream_name":"stdout","time":17314.181372115,"data":"12:49:48 PROBCOVER 100 mlp seed 3 macroF1 0.3123 cov 0.295 thm1 True thm3  secs 327.9\n"}
+,{"stream_name":"stdout","time":17402.58681772,"data":"12:51:17 MAXHERDING 100 hgb seed 3 macroF1 0.2952 cov 0.295 thm1 True thm3  secs 464.9\n"}
+,{"stream_name":"stdout","time":17441.450216513,"data":"12:51:55 MAXHERDING 100 mlp seed 3 macroF1 0.3345 cov 0.295 thm1 True thm3  secs 416.0\n"}
+,{"stream_name":"stdout","time":17441.579246686,"data":"12:51:56 seed 3 total secs 4309.7\n"}
+,{"stream_name":"stdout","time":17554.3378494,"data":"12:53:48 ORACLE 0 hgb seed 4 macroF1 0.6584 secs 103.5 \n"}
+,{"stream_name":"stdout","time":17723.521977904,"data":"12:56:38 ORACLE 0 mlp seed 4 macroF1 0.6645 secs 165.5 \n"}
+,{"stream_name":"stdout","time":17750.26254625,"data":"12:57:04 TGT 50 hgb seed 4 macroF1 0.2052 secs 24.1 early stopping off (family with 1 labelled row)\n"}
+,{"stream_name":"stdout","time":17796.256856781,"data":"12:57:50 SSL 50 hgb seed 4 macroF1 0.1777 secs 43.4 early stopping off (family with 1 labelled row)\n"}
+,{"stream_name":"stderr","time":17796.260081508,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":17796.260110672,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":17796.34976956,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (40) reached and the optimization hasn't converged yet.\n"}
+,{"stream_name":"stderr","time":17796.352694857,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":17801.005709491,"data":"12:57:55 TGT 50 mlp seed 4 macroF1 0.1963 secs 1.2 early stopping off (family with 1 labelled row)\n"}
+,{"stream_name":"stderr","time":17801.016376963,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":17801.016401093,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":17801.103899035,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (40) reached and the optimization hasn't converged yet.\n"}
+,{"stream_name":"stderr","time":17801.106724706,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":17858.853887724,"data":"12:58:53 SSL 50 mlp seed 4 macroF1 0.2092 secs 54.3 early stopping off (family with 1 labelled row)\n"}
+,{"stream_name":"stderr","time":17872.088440586,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/semi_supervised/_label_propagation.py:231: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":17872.088485235,"data":"  probabilities /= normalizer\n"}
+,{"stream_name":"stderr","time":17884.330555128,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/semi_supervised/_label_propagation.py:231: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":17884.330600391,"data":"  probabilities /= normalizer\n"}
+,{"stream_name":"stderr","time":17890.418929628,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/semi_supervised/_label_propagation.py:231: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":17890.418974728,"data":"  probabilities /= normalizer\n"}
+,{"stream_name":"stdout","time":17892.399739935,"data":"12:59:26 LS 50 knn seed 4 macroF1 0.0759 secs 31.6 \n"}
+,{"stream_name":"stdout","time":18245.930405713,"data":"13:05:20 TABPFN 50 tabpfn seed 4 macroF1 0.2344 secs 350.2 \n"}
+,{"stream_name":"stdout","time":18572.241911659,"data":"13:10:46 TABICL 50 tabicl seed 4 macroF1 0.2265 secs 323.0 \n"}
+,{"stream_name":"stdout","time":18627.988624727,"data":"13:11:42 TGT 100 hgb seed 4 macroF1 0.324 secs 52.7 early stopping off (family with 1 labelled row)\n"}
+,{"stream_name":"stdout","time":18702.011157616,"data":"13:12:56 SSL 100 hgb seed 4 macroF1 0.268 secs 71.1 early stopping off (family with 1 labelled row)\n"}
+,{"stream_name":"stderr","time":18702.014235052,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":18702.014268895,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":18702.129950189,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (40) reached and the optimization hasn't converged yet.\n"}
+,{"stream_name":"stderr","time":18702.13002487,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":18706.8160364,"data":"13:13:01 TGT 100 mlp seed 4 macroF1 0.222 secs 1.3 early stopping off (family with 1 labelled row)\n"}
+,{"stream_name":"stderr","time":18706.827664686,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":18706.827692699,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":18706.944518931,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (40) reached and the optimization hasn't converged yet.\n"}
+,{"stream_name":"stderr","time":18706.944550064,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":18765.288606573,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (40) reached and the optimization hasn't converged yet.\n"}
+,{"stream_name":"stderr","time":18765.288661943,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":18775.418650247,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (40) reached and the optimization hasn't converged yet.\n"}
+,{"stream_name":"stderr","time":18775.418698234,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":18798.301966457,"data":"13:14:32 SSL 100 mlp seed 4 macroF1 0.2258 secs 87.9 early stopping off (family with 1 labelled row)\n"}
+,{"stream_name":"stderr","time":18811.95966433,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/semi_supervised/_label_propagation.py:231: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":18811.959720679,"data":"  probabilities /= normalizer\n"}
+,{"stream_name":"stderr","time":18824.561893993,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/semi_supervised/_label_propagation.py:231: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":18824.561949068,"data":"  probabilities /= normalizer\n"}
+,{"stream_name":"stderr","time":18830.773743279,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/semi_supervised/_label_propagation.py:231: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":18830.773791458,"data":"  probabilities /= normalizer\n"}
+,{"stream_name":"stdout","time":18832.852611572,"data":"13:15:07 LS 100 knn seed 4 macroF1 0.1254 secs 32.5 \n"}
+,{"stream_name":"stdout","time":19206.303000495,"data":"13:21:20 TABPFN 100 tabpfn seed 4 macroF1 0.3327 secs 370.0 \n"}
+,{"stream_name":"stdout","time":19536.028501685,"data":"13:26:50 TABICL 100 tabicl seed 4 macroF1 0.3012 secs 326.4 \n"}
+,{"stream_name":"stdout","time":19703.972578096,"data":"13:29:38 seed 4 S1-S3 done {'rankgauss': 129.5, 's1_train': 20.3, 's1_encode': 1.3, 's2_kmeans': 56.9, 's2_assign': 39.4, 's3_rho': 0.0, 'eps': 47.8} encoder loss 7.443 eps_S 0.9613\n"}
+,{"stream_name":"stdout","time":20455.943162118,"data":"13:42:10 FLOWSEED 50 hgb seed 4 macroF1 0.2763 cov 0.139 thm1 True thm3 True secs 78.8\n"}
+,{"stream_name":"stdout","time":20490.990111956,"data":"13:42:45 FLOWSEED 50 mlp seed 4 macroF1 0.2682 cov 0.139 thm1 True thm3 True secs 32.5\n"}
+,{"stream_name":"stdout","time":20546.302835953,"data":"13:43:40 RANDOM 50 hgb seed 4 macroF1 0.3004 cov 0.178 thm1 True thm3  secs 52.5\n"}
+,{"stream_name":"stdout","time":20577.270297497,"data":"13:44:11 RANDOM 50 mlp seed 4 macroF1 0.2977 cov 0.178 thm1 True thm3  secs 28.1\n"}
+,{"stream_name":"stdout","time":20607.432251509,"data":"13:44:41 MARGIN 50 hgb seed 4 macroF1 0.1706 cov 0.175 thm1 True thm3  secs 30.6\n"}
+,{"stream_name":"stdout","time":20633.081696251,"data":"13:45:07 MARGIN 50 mlp seed 4 macroF1 0.1754 cov 0.175 thm1 True thm3  secs 26.1\n"}
+,{"stream_name":"stdout","time":20677.125266,"data":"13:45:51 KCENTER 50 hgb seed 4 macroF1 0.2379 cov 0.086 thm1 True thm3  secs 47.7\n"}
+,{"stream_name":"stdout","time":20692.652010305,"data":"13:46:07 KCENTER 50 mlp seed 4 macroF1 0.2352 cov 0.086 thm1 True thm3  secs 19.1\n"}
+,{"stream_name":"stdout","time":20722.258431283,"data":"13:46:36 TYPICLUST 50 hgb seed 4 macroF1 0.325 cov 0.187 thm1 True thm3  secs 34.1\n"}
+,{"stream_name":"stdout","time":20753.561655877,"data":"13:47:08 TYPICLUST 50 mlp seed 4 macroF1 0.3018 cov 0.187 thm1 True thm3  secs 36.1\n"}
+,{"stream_name":"stdout","time":20812.525601385,"data":"13:48:07 PROBCOVER 50 hgb seed 4 macroF1 0.2123 cov 0.201 thm1 True thm3  secs 328.7\n"}
+,{"stream_name":"stdout","time":20868.727694916,"data":"13:49:03 PROBCOVER 50 mlp seed 4 macroF1 0.2466 cov 0.201 thm1 True thm3  secs 326.1\n"}
+,{"stream_name":"stdout","time":20935.253348542,"data":"13:50:09 MAXHERDING 50 hgb seed 4 macroF1 0.2012 cov 0.203 thm1 True thm3  secs 443.1\n"}
+,{"stream_name":"stdout","time":20967.955920134,"data":"13:50:42 MAXHERDING 50 mlp seed 4 macroF1 0.2606 cov 0.203 thm1 True thm3  secs 409.4\n"}
+,{"stream_name":"stdout","time":21028.726934829,"data":"13:51:43 FLOWSEED 100 hgb seed 4 macroF1 0.3788 cov 0.252 thm1 True thm3 True secs 26.1\n"}
+,{"stream_name":"stdout","time":21111.273947852,"data":"13:53:05 FLOWSEED 100 mlp seed 4 macroF1 0.3636 cov 0.252 thm1 True thm3 True secs 80.6\n"}
+,{"stream_name":"stdout","time":21145.455691067,"data":"13:53:39 RANDOM 100 hgb seed 4 macroF1 0.3274 cov 0.275 thm1 True thm3  secs 31.1\n"}
+,{"stream_name":"stderr","time":21239.64956383,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (40) reached and the optimization hasn't converged yet.\n"}
+,{"stream_name":"stderr","time":21239.649656069,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":21244.870340679,"data":"13:55:19 RANDOM 100 mlp seed 4 macroF1 0.3206 cov 0.275 thm1 True thm3  secs 97.6\n"}
+,{"stream_name":"stdout","time":21371.927463812,"data":"13:57:26 MARGIN 100 hgb seed 4 macroF1 0.2062 cov 0.205 thm1 True thm3  secs 141.8\n"}
+,{"stream_name":"stderr","time":21470.153048236,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (40) reached and the optimization hasn't converged yet.\n"}
+,{"stream_name":"stderr","time":21470.153110317,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":21476.833777392,"data":"13:59:11 MARGIN 100 mlp seed 4 macroF1 0.143 cov 0.205 thm1 True thm3  secs 120.4\n"}
+,{"stream_name":"stdout","time":21495.140999815,"data":"13:59:29 KCENTER 100 hgb seed 4 macroF1 0.2161 cov 0.113 thm1 True thm3  secs 21.9\n"}
+,{"stream_name":"stdout","time":21516.060440337,"data":"13:59:50 KCENTER 100 mlp seed 4 macroF1 0.2338 cov 0.113 thm1 True thm3  secs 24.7\n"}
+,{"stream_name":"stdout","time":21600.33252647,"data":"14:01:14 TYPICLUST 100 hgb seed 4 macroF1 0.4332 cov 0.298 thm1 True thm3  secs 94.6\n"}
+,{"stream_name":"stdout","time":21633.683896846,"data":"14:01:48 TYPICLUST 100 mlp seed 4 macroF1 0.3977 cov 0.298 thm1 True thm3  secs 44.4\n"}
+,{"stream_name":"stdout","time":21721.757246507,"data":"14:03:16 PROBCOVER 100 hgb seed 4 macroF1 0.3193 cov 0.291 thm1 True thm3  secs 357.9\n"}
+,{"stream_name":"stdout","time":21748.408507175,"data":"14:03:42 PROBCOVER 100 mlp seed 4 macroF1 0.2788 cov 0.291 thm1 True thm3  secs 296.8\n"}
+,{"stream_name":"stdout","time":21819.776827735,"data":"14:04:54 MAXHERDING 100 hgb seed 4 macroF1 0.2754 cov 0.294 thm1 True thm3  secs 447.8\n"}
+,{"stream_name":"stdout","time":21916.891021397,"data":"14:06:31 MAXHERDING 100 mlp seed 4 macroF1 0.3441 cov 0.294 thm1 True thm3  secs 474.4\n"}
+,{"stream_name":"stdout","time":21917.017970755,"data":"14:06:31 seed 4 total secs 4475.4\n"}
+,{"stream_name":"stdout","time":21917.018002748,"data":"14:06:31 DONE total secs 21897.2\n"}
+,{"stream_name":"stderr","time":21923.82637319,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":21923.826399986,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":21924.101530011,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":21924.101554807,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":21924.936238798,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":21926.260937709,"data":"[NbConvertApp] Writing 514168 bytes to __results__.html\n"}
+]

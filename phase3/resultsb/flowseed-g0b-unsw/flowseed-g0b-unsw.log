@@ -1,0 +1,102 @@
+[{"stream_name":"stdout","time":19.150205849,"data":"06:32:48 env {'dataset': 'NF-UNSW-NB15-v3', 'seeds': [0, 1, 2, 3, 4], 'smoke': False, 'python': '3.13.16', 'kaggle': True, 'amendment': 'A5 attack families', 'torch': '2.11.0+cu130', 'cuda': True, 'gpu': 'Tesla T4'}\n"}
+,{"stream_name":"stdout","time":19.150270049,"data":"06:32:48 downloading NF-UNSW-NB15-v3 110825147 bytes\n"}
+,{"stream_name":"stdout","time":40.71682284,"data":"06:33:10 data {'n': 2365424, 'pool': 1419254, 'test': 709628, 'pool_counts': {'Analysis': 514, 'Backdoor': 3188, 'Benign': 1376795, 'DoS': 1737, 'Exploits': 13132, 'Fuzzers': 11880, 'Generic': 5596, 'Reconnaissance': 5380, 'Shellcode': 982, 'Worms': 50}, 'test_counts': {'Analysis': 580, 'Backdoor': 1406, 'Benign': 647124, 'DoS': 2742, 'Exploits': 21332, 'Fuzzers': 16217, 'Generic': 10408, 'Reconnaissance': 8770, 'Shellcode': 974, 'Worms': 75}, 'scored': ['Analysis', 'Backdoor', 'Benign', 'DoS', 'Exploits', 'Fuzzers', 'Generic', 'Reconnaissance', 'Shellcode', 'Worms'], 'load_secs': 21.6}\n"}
+,{"stream_name":"stdout","time":41.595458308,"data":"06:33:11 seed 0 labelled families {'Backdoor': 1, 'Benign': 97, 'Exploits': 1, 'Fuzzers': 1}\n"}
+,{"stream_name":"stderr","time":46.721255702,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":109.681789083,"data":"06:34:19 ORACLE hgb seed 0 macroF1 0.5523 secs 61.6 \n"}
+,{"stream_name":"stdout","time":140.676627681,"data":"06:34:50 TGT100 hgb seed 0 macroF1 0.1266 secs 31.0 early stopping off (family with 1 labelled row)\n"}
+,{"stream_name":"stdout","time":186.378534786,"data":"06:35:35 SSL100 hgb seed 0 macroF1 0.0994 secs 45.7 early stopping off (family with 1 labelled row)\n"}
+,{"stream_name":"stdout","time":445.702515481,"data":"06:39:55 ORACLE mlp seed 0 macroF1 0.5525 secs 259.3 \n"}
+,{"stream_name":"stderr","time":445.706083389,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":445.706101317,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":445.821818533,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (40) reached and the optimization hasn't converged yet.\n"}
+,{"stream_name":"stderr","time":445.821845906,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":449.322333588,"data":"06:39:58 TGT100 mlp seed 0 macroF1 0.1392 secs 3.6 early stopping off (family with 1 labelled row)\n"}
+,{"stream_name":"stderr","time":449.332932507,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":449.332958401,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":449.443829247,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (40) reached and the optimization hasn't converged yet.\n"}
+,{"stream_name":"stderr","time":449.443857117,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":500.128434058,"data":"06:40:49 SSL100 mlp seed 0 macroF1 0.1311 secs 50.8 early stopping off (family with 1 labelled row)\n"}
+,{"stream_name":"stdout","time":895.899190068,"data":"06:47:25 TABPFN100 tabpfn seed 0 macroF1 0.1871 secs 395.8 \n"}
+,{"stream_name":"stdout","time":895.900229285,"data":"INFO: You are downloading 'tabicl-classifier-v2-20260212.ckpt', the latest best-performing version, used in our TabICLv2 paper.\n"}
+,{"stream_name":"stdout","time":895.900260255,"data":"\n"}
+,{"stream_name":"stdout","time":895.900264737,"data":"Checkpoint 'tabicl-classifier-v2-20260212.ckpt' not cached.\n"}
+,{"stream_name":"stdout","time":895.90026894,"data":" Downloading from Hugging Face Hub (jingang/TabICL).\n"}
+,{"stream_name":"stdout","time":895.90027304,"data":"\n"}
+,{"stream_name":"stdout","time":1258.04989866,"data":"06:53:27 TABICL100 tabicl seed 0 macroF1 0.1977 secs 362.2 \n"}
+,{"stream_name":"stdout","time":1258.300245095,"data":"06:53:27 seed 1 labelled families {'Benign': 98, 'Exploits': 2}\n"}
+,{"stream_name":"stdout","time":1354.846392511,"data":"06:55:04 ORACLE hgb seed 1 macroF1 0.5565 secs 96.4 \n"}
+,{"stream_name":"stdout","time":1362.284301716,"data":"06:55:11 TGT100 hgb seed 1 macroF1 0.122 secs 7.4 \n"}
+,{"stream_name":"stdout","time":1376.965219477,"data":"06:55:26 SSL100 hgb seed 1 macroF1 0.1157 secs 14.7 \n"}
+,{"stream_name":"stdout","time":1759.91628109,"data":"07:01:49 ORACLE mlp seed 1 macroF1 0.5552 secs 383.0 \n"}
+,{"stream_name":"stderr","time":1759.920803931,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":1759.920828476,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":1762.617521731,"data":"07:01:52 TGT100 mlp seed 1 macroF1 0.0954 secs 2.7 \n"}
+,{"stream_name":"stderr","time":1762.628772413,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":1762.628799663,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1762.721750329,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":1762.72178877,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1762.825733289,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":1762.825773898,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":1765.486187121,"data":"07:01:54 SSL100 mlp seed 1 macroF1 0.0954 secs 2.9 \n"}
+,{"stream_name":"stdout","time":2180.384760401,"data":"07:08:49 TABPFN100 tabpfn seed 1 macroF1 0.1506 secs 414.9 \n"}
+,{"stream_name":"stdout","time":2541.231008259,"data":"07:14:50 TABICL100 tabicl seed 1 macroF1 0.1507 secs 360.8 \n"}
+,{"stream_name":"stdout","time":2541.503802513,"data":"07:14:50 seed 2 labelled families {'Benign': 99, 'Exploits': 1}\n"}
+,{"stream_name":"stdout","time":2606.882078004,"data":"07:15:56 ORACLE hgb seed 2 macroF1 0.536 secs 65.2 \n"}
+,{"stream_name":"stdout","time":2614.364310683,"data":"07:16:03 TGT100 hgb seed 2 macroF1 0.106 secs 7.5 early stopping off (family with 1 labelled row)\n"}
+,{"stream_name":"stdout","time":2622.799916408,"data":"07:16:12 SSL100 hgb seed 2 macroF1 0.0964 secs 8.4 early stopping off (family with 1 labelled row)\n"}
+,{"stream_name":"stdout","time":3009.110375156,"data":"07:22:38 ORACLE mlp seed 2 macroF1 0.5544 secs 386.3 \n"}
+,{"stream_name":"stderr","time":3009.113843661,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":3009.113870328,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3009.221733249,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (40) reached and the optimization hasn't converged yet.\n"}
+,{"stream_name":"stderr","time":3009.221757512,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":3012.456640421,"data":"07:22:41 TGT100 mlp seed 2 macroF1 0.1012 secs 3.3 early stopping off (family with 1 labelled row)\n"}
+,{"stream_name":"stderr","time":3012.467050343,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":3012.46707956,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3012.5803486,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (40) reached and the optimization hasn't converged yet.\n"}
+,{"stream_name":"stderr","time":3012.580383595,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":3029.289456775,"data":"07:22:58 SSL100 mlp seed 2 macroF1 0.0954 secs 16.8 early stopping off (family with 1 labelled row)\n"}
+,{"stream_name":"stdout","time":3405.723856889,"data":"07:29:15 TABPFN100 tabpfn seed 2 macroF1 0.1506 secs 376.4 \n"}
+,{"stream_name":"stdout","time":3760.635603785,"data":"07:35:10 TABICL100 tabicl seed 2 macroF1 0.1506 secs 354.9 \n"}
+,{"stream_name":"stdout","time":3760.882018174,"data":"07:35:10 seed 3 labelled families {'Benign': 97, 'Exploits': 1, 'Fuzzers': 1, 'Shellcode': 1}\n"}
+,{"stream_name":"stdout","time":3871.584144289,"data":"07:37:01 ORACLE hgb seed 3 macroF1 0.5414 secs 110.6 \n"}
+,{"stream_name":"stdout","time":3897.530869488,"data":"07:37:27 TGT100 hgb seed 3 macroF1 0.1227 secs 25.9 early stopping off (family with 1 labelled row)\n"}
+,{"stream_name":"stdout","time":3943.092352224,"data":"07:38:12 SSL100 hgb seed 3 macroF1 0.1216 secs 45.6 early stopping off (family with 1 labelled row)\n"}
+,{"stream_name":"stdout","time":4132.522508044,"data":"07:41:22 ORACLE mlp seed 3 macroF1 0.5553 secs 189.4 \n"}
+,{"stream_name":"stderr","time":4132.525793379,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":4132.525813301,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4132.631283169,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (40) reached and the optimization hasn't converged yet.\n"}
+,{"stream_name":"stderr","time":4132.633713453,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":4135.976418626,"data":"07:41:25 TGT100 mlp seed 3 macroF1 0.1456 secs 3.5 early stopping off (family with 1 labelled row)\n"}
+,{"stream_name":"stderr","time":4135.986363851,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":4135.986389073,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4136.094749855,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (40) reached and the optimization hasn't converged yet.\n"}
+,{"stream_name":"stderr","time":4136.094775704,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":4180.503261566,"data":"07:42:09 SSL100 mlp seed 3 macroF1 0.148 secs 44.5 early stopping off (family with 1 labelled row)\n"}
+,{"stream_name":"stdout","time":4560.565304946,"data":"07:48:30 TABPFN100 tabpfn seed 3 macroF1 0.1687 secs 380.1 \n"}
+,{"stream_name":"stdout","time":4914.725337071,"data":"07:54:24 TABICL100 tabicl seed 3 macroF1 0.1686 secs 354.2 \n"}
+,{"stream_name":"stdout","time":4914.971047798,"data":"07:54:24 seed 4 labelled families {'Benign': 97, 'Exploits': 1, 'Fuzzers': 1, 'Shellcode': 1}\n"}
+,{"stream_name":"stdout","time":5007.072247074,"data":"07:55:56 ORACLE hgb seed 4 macroF1 0.533 secs 92.0 \n"}
+,{"stream_name":"stdout","time":5036.200276907,"data":"07:56:25 TGT100 hgb seed 4 macroF1 0.1404 secs 29.1 early stopping off (family with 1 labelled row)\n"}
+,{"stream_name":"stdout","time":5091.278360458,"data":"07:57:20 SSL100 hgb seed 4 macroF1 0.1518 secs 55.1 early stopping off (family with 1 labelled row)\n"}
+,{"stream_name":"stdout","time":5461.494148331,"data":"08:03:30 ORACLE mlp seed 4 macroF1 0.5179 secs 370.2 \n"}
+,{"stream_name":"stderr","time":5461.497575486,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":5461.497592673,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":5461.610172695,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (40) reached and the optimization hasn't converged yet.\n"}
+,{"stream_name":"stderr","time":5461.611733672,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":5464.963796781,"data":"08:03:34 TGT100 mlp seed 4 macroF1 0.1553 secs 3.5 early stopping off (family with 1 labelled row)\n"}
+,{"stream_name":"stderr","time":5464.973530763,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":5464.973549881,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":5465.084726392,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (40) reached and the optimization hasn't converged yet.\n"}
+,{"stream_name":"stderr","time":5465.084765494,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":5520.836544622,"data":"08:04:30 SSL100 mlp seed 4 macroF1 0.1338 secs 55.9 early stopping off (family with 1 labelled row)\n"}
+,{"stream_name":"stdout","time":5896.528957477,"data":"08:10:46 TABPFN100 tabpfn seed 4 macroF1 0.1795 secs 375.7 \n"}
+,{"stream_name":"stdout","time":6249.31876552,"data":"08:16:38 TABICL100 tabicl seed 4 macroF1 0.1939 secs 352.8 \n"}
+,{"stream_name":"stdout","time":6249.318805227,"data":"08:16:38 DONE total secs 6230.2\n"}
+,{"stream_name":"stderr","time":6255.435913038,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":6255.435942384,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":6255.69698676,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":6255.697011585,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":6256.508787111,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":6257.600277778,"data":"[NbConvertApp] Writing 363040 bytes to __results__.html\n"}
+]

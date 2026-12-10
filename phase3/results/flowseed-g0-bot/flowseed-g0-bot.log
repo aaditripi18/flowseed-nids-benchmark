@@ -1,0 +1,103 @@
+[{"stream_name":"stdout","time":16.414540774,"data":"13:42:38 env {'dataset': 'NF-BoT-IoT-v3', 'seeds': [0, 1, 2, 3, 4], 'smoke': False, 'python': '3.13.16', 'kaggle': True, 'torch': '2.11.0+cu130', 'cuda': True, 'gpu': 'Tesla T4'}\n"}
+,{"stream_name":"stdout","time":16.414591563,"data":"13:42:38 downloading NF-BoT-IoT-v3 72956946 bytes\n"}
+,{"stream_name":"stdout","time":99.374310847,"data":"13:44:01 data {'n': 16933808, 'n_features': 47, 'pool': 10160284, 'test': 5080143, 'pool_attack': 0.9950704133860825, 'test_attack': 0.9996722533204282, 'load_secs': 83.0}\n"}
+,{"stream_name":"stderr","time":105.458139958,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":109.560111491,"data":"13:44:11 ORACLE hgb seed 0 f1 0.9315 secs 2.9\n"}
+,{"stream_name":"stdout","time":118.750390393,"data":"13:44:20 TGT100 hgb seed 0 f1 0.6391 secs 9.2\n"}
+,{"stream_name":"stdout","time":123.668763547,"data":"13:44:25 SSL100 hgb seed 0 f1 0.6103 secs 4.9\n"}
+,{"stream_name":"stdout","time":215.834227066,"data":"13:45:57 ORACLE mlp seed 0 f1 0.9792 secs 92.2\n"}
+,{"stream_name":"stderr","time":215.839395421,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":215.839427261,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":217.541891541,"data":"13:45:59 TGT100 mlp seed 0 f1 0.4839 secs 1.7\n"}
+,{"stream_name":"stderr","time":217.55354294,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":217.553575305,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":217.661033488,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":217.661081596,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":217.832373288,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":217.832419132,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":235.132055009,"data":"13:46:17 SSL100 mlp seed 0 f1 0.8197 secs 17.6\n"}
+,{"stream_name":"stdout","time":625.880095649,"data":"13:52:47 TABPFN100 tabpfn seed 0 f1 0.5697 secs 390.7\n"}
+,{"stream_name":"stdout","time":625.881330471,"data":"INFO: You are downloading 'tabicl-classifier-v2-20260212.ckpt', the latest best-performing version, used in our TabICLv2 paper.\n"}
+,{"stream_name":"stdout","time":625.881354155,"data":"\n"}
+,{"stream_name":"stdout","time":625.881360921,"data":"Checkpoint 'tabicl-classifier-v2-20260212.ckpt' not cached.\n"}
+,{"stream_name":"stdout","time":625.881366756,"data":" Downloading from Hugging Face Hub (jingang/TabICL).\n"}
+,{"stream_name":"stdout","time":625.881371466,"data":"\n"}
+,{"stream_name":"stdout","time":967.262257134,"data":"13:58:29 TABICL100 tabicl seed 0 f1 0.578 secs 341.4\n"}
+,{"stream_name":"stdout","time":970.858504038,"data":"13:58:32 ORACLE hgb seed 1 f1 0.9548 secs 2.8\n"}
+,{"stream_name":"stdout","time":979.28173643,"data":"13:58:41 TGT100 hgb seed 1 f1 0.521 secs 8.4\n"}
+,{"stream_name":"stdout","time":987.712001025,"data":"13:58:49 SSL100 hgb seed 1 f1 0.5202 secs 8.4\n"}
+,{"stream_name":"stdout","time":1073.964083211,"data":"14:00:15 ORACLE mlp seed 1 f1 0.9711 secs 86.3\n"}
+,{"stream_name":"stderr","time":1073.96839793,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":1073.968425862,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":1075.672849547,"data":"14:00:17 TGT100 mlp seed 1 f1 0.5166 secs 1.7\n"}
+,{"stream_name":"stderr","time":1075.68445595,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":1075.684484061,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":1120.421429488,"data":"14:01:02 SSL100 mlp seed 1 f1 0.5169 secs 44.7\n"}
+,{"stream_name":"stdout","time":1496.694801916,"data":"14:07:18 TABPFN100 tabpfn seed 1 f1 0.521 secs 376.3\n"}
+,{"stream_name":"stdout","time":1822.347449312,"data":"14:12:44 TABICL100 tabicl seed 1 f1 0.5207 secs 325.7\n"}
+,{"stream_name":"stdout","time":1826.110785907,"data":"14:12:48 ORACLE hgb seed 2 f1 0.9378 secs 3.0\n"}
+,{"stream_name":"stdout","time":1835.005957927,"data":"14:12:56 TGT100 hgb seed 2 f1 0.6378 secs 8.9\n"}
+,{"stream_name":"stdout","time":1839.549243981,"data":"14:13:01 SSL100 hgb seed 2 f1 0.6338 secs 4.5\n"}
+,{"stream_name":"stdout","time":1930.159366676,"data":"14:14:32 ORACLE mlp seed 2 f1 0.9245 secs 90.6\n"}
+,{"stream_name":"stderr","time":1930.163975692,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":1930.163998987,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":1931.85529037,"data":"14:14:33 TGT100 mlp seed 2 f1 0.4508 secs 1.7\n"}
+,{"stream_name":"stderr","time":1931.867687536,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":1931.867732547,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1931.967949369,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":1931.967982829,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1932.089710944,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":1932.089740579,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1932.234857196,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":1932.234894647,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":1950.305261698,"data":"14:14:52 SSL100 mlp seed 2 f1 0.5118 secs 18.4\n"}
+,{"stream_name":"stdout","time":2351.517318248,"data":"14:21:33 TABPFN100 tabpfn seed 2 f1 0.5615 secs 401.2\n"}
+,{"stream_name":"stdout","time":2691.570461981,"data":"14:27:13 TABICL100 tabicl seed 2 f1 0.5615 secs 340.1\n"}
+,{"stream_name":"stdout","time":2695.942408199,"data":"14:27:17 ORACLE hgb seed 3 f1 0.9378 secs 3.6\n"}
+,{"stream_name":"stdout","time":2704.589277006,"data":"14:27:26 TGT100 hgb seed 3 f1 0.5348 secs 8.6\n"}
+,{"stream_name":"stdout","time":2714.287769337,"data":"14:27:36 SSL100 hgb seed 3 f1 0.5397 secs 9.7\n"}
+,{"stream_name":"stdout","time":2790.582164122,"data":"14:28:52 ORACLE mlp seed 3 f1 0.9826 secs 76.3\n"}
+,{"stream_name":"stderr","time":2790.58668295,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":2790.586725432,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":2792.345127602,"data":"14:28:54 TGT100 mlp seed 3 f1 0.5132 secs 1.8\n"}
+,{"stream_name":"stderr","time":2792.356934948,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":2792.356977961,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2792.467812007,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":2792.467873401,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2792.569676282,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":2792.56973548,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":2794.273427103,"data":"14:28:56 SSL100 mlp seed 3 f1 0.4756 secs 1.9\n"}
+,{"stream_name":"stdout","time":3195.351188817,"data":"14:35:37 TABPFN100 tabpfn seed 3 f1 0.9051 secs 401.1\n"}
+,{"stream_name":"stdout","time":3536.035910088,"data":"14:41:18 TABICL100 tabicl seed 3 f1 0.6385 secs 340.7\n"}
+,{"stream_name":"stdout","time":3539.580509254,"data":"14:41:21 ORACLE hgb seed 4 f1 0.9513 secs 2.7\n"}
+,{"stream_name":"stdout","time":3548.891793271,"data":"14:41:30 TGT100 hgb seed 4 f1 0.5098 secs 9.3\n"}
+,{"stream_name":"stdout","time":3558.487251693,"data":"14:41:40 SSL100 hgb seed 4 f1 0.5058 secs 9.6\n"}
+,{"stream_name":"stdout","time":3634.845497792,"data":"14:42:56 ORACLE mlp seed 4 f1 0.9671 secs 76.4\n"}
+,{"stream_name":"stderr","time":3634.850042455,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":3634.850063999,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":3636.520425492,"data":"14:42:58 TGT100 mlp seed 4 f1 0.3964 secs 1.7\n"}
+,{"stream_name":"stderr","time":3636.532072885,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":3636.532088964,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3636.626759913,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":3636.626797822,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3636.721917297,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":3636.721952319,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3636.829165635,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":3636.829200956,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3636.928751063,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":3636.928786172,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3637.029218935,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":3637.029251518,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3637.129794951,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":3637.129828954,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":3638.803439078,"data":"14:43:00 SSL100 mlp seed 4 f1 0.4756 secs 2.3\n"}
+,{"stream_name":"stdout","time":4009.476225812,"data":"14:49:11 TABPFN100 tabpfn seed 4 f1 0.5527 secs 370.7\n"}
+,{"stream_name":"stdout","time":4328.636962266,"data":"14:54:30 TABICL100 tabicl seed 4 f1 0.5142 secs 319.2\n"}
+,{"stream_name":"stdout","time":4328.63701094,"data":"14:54:30 DONE total secs 4312.2\n"}
+,{"stream_name":"stderr","time":4333.969479548,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":4333.969509246,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":4334.184205637,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":4334.184232072,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":4334.959071968,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":4335.96981213,"data":"[NbConvertApp] Writing 348441 bytes to __results__.html\n"}
+]

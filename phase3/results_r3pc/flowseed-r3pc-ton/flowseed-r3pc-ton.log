@@ -1,0 +1,155 @@
+[{"stream_name":"stdout","time":15.686433366,"data":"08:34:47 env {'dataset': 'NF-ToN-IoT-v3', 'pc_curve_seeds': [0, 1, 2, 3, 4], 'pc_b50_seeds': [], 'curve_seeds': [], 'plain_seeds': [], 'iid_seeds': [], 'smoke': False, 'cfg': {'d': 32, 'hidden': 256, 'steps': 2000, 'batch': 4096, 'lr': 0.001, 'tau': 1.0, 'corrupt': 0.3, 'm': 16384, 'k': 32, 'c': 1.0, 'km_sample': 1000000, 'km_iters': 20, 'n_sub': 100000, 'eps_sample': 20000, 'pseudo_cap': 200000, 'margin_rounds': 5, 'margin_warm': 10, 'typ_nn': 20, 'typ_cap': 20000}, 'python': '3.13.16', 'kaggle': True, 'torch': '2.11.0+cu130', 'device': 'cuda', 'gpu': 'Tesla T4', 'amendment': 'A8 Round 3 (A5 families; A6 per-family chronological split, iid split check); A9 ProbCover K=B per budget'}\n"}
+,{"stream_name":"stdout","time":15.686507946,"data":"08:34:47 downloading NF-ToN-IoT-v3 417476635 bytes\n"}
+,{"stream_name":"stdout","time":164.447965381,"data":"08:37:16 data a6 {'pool': 16512152, 'test': 8256084, 'scored': ['Backdoor', 'Benign', 'ddos', 'dos', 'injection', 'mitm', 'password', 'ransomware', 'scanning', 'xss']}\n"}
+,{"stream_name":"stdout","time":518.547362827,"data":"08:43:10 a6 seed 0 S1-S3 done {'rankgauss': 143.0, 's1_train': 26.0, 's1_encode': 1.7, 's2_kmeans': 57.5, 's2_assign': 49.8, 's3_rho': 0.0, 'eps': 67.7} encoder loss 7.479 eps_S 0.9889\n"}
+,{"stream_name":"stdout","time":641.105988127,"data":"08:45:13 a6 PROBCOVER 20 hgb seed 0 macroF1 0.2004 cov 0.442 thm1 True thm3  secs 120.3\n"}
+,{"stream_name":"stdout","time":667.452838605,"data":"08:45:39 a6 PROBCOVER 20 mlp seed 0 macroF1 0.2393 cov 0.442 thm1 True thm3  secs 82.1\n"}
+,{"stream_name":"stdout","time":669.462032121,"data":"08:45:41 a6 PROBCOVER-PLAIN 20 hgb seed 0 macroF1 0.0758 secs 57.6\n"}
+,{"stream_name":"stderr","time":669.465638707,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":669.465654853,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":669.545391472,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (40) reached and the optimization hasn't converged yet.\n"}
+,{"stream_name":"stderr","time":669.54542753,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":672.59886603,"data":"08:45:44 a6 PROBCOVER-PLAIN 20 mlp seed 0 macroF1 0.2394 secs 57.7\n"}
+,{"stream_name":"stdout","time":904.124745548,"data":"08:49:36 a6 PROBCOVER 50 hgb seed 0 macroF1 0.2083 cov 0.705 thm1 True thm3  secs 229.7\n"}
+,{"stream_name":"stdout","time":938.319256565,"data":"08:50:10 a6 PROBCOVER 50 mlp seed 0 macroF1 0.2098 cov 0.705 thm1 True thm3  secs 171.2\n"}
+,{"stream_name":"stdout","time":981.854274852,"data":"08:50:53 a6 PROBCOVER-PLAIN 50 hgb seed 0 macroF1 0.2169 secs 179.3\n"}
+,{"stream_name":"stderr","time":981.857397806,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":981.857421857,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":981.949766439,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (40) reached and the optimization hasn't converged yet.\n"}
+,{"stream_name":"stderr","time":981.949803548,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":985.020795614,"data":"08:50:57 a6 PROBCOVER-PLAIN 50 mlp seed 0 macroF1 0.2233 secs 138.7\n"}
+,{"stream_name":"stdout","time":1329.900986011,"data":"08:56:41 a6 PROBCOVER-PLAIN 100 hgb seed 0 macroF1 0.4125 secs 343.1\n"}
+,{"stream_name":"stderr","time":1329.904232481,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":1329.904251948,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":1333.17378889,"data":"08:56:45 a6 PROBCOVER-PLAIN 100 mlp seed 0 macroF1 0.2804 secs 274.1\n"}
+,{"stream_name":"stdout","time":1926.202387715,"data":"09:06:38 a6 PROBCOVER 200 hgb seed 0 macroF1 0.4032 cov 0.798 thm1 True thm3  secs 591.2\n"}
+,{"stream_name":"stdout","time":2028.072125183,"data":"09:08:20 a6 PROBCOVER 200 mlp seed 0 macroF1 0.4164 cov 0.798 thm1 True thm3  secs 645.6\n"}
+,{"stream_name":"stdout","time":2104.780228653,"data":"09:09:36 a6 PROBCOVER-PLAIN 200 hgb seed 0 macroF1 0.4136 secs 618.0\n"}
+,{"stream_name":"stderr","time":2104.783958697,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":2104.784001663,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":2108.050470883,"data":"09:09:40 a6 PROBCOVER-PLAIN 200 mlp seed 0 macroF1 0.3741 secs 544.5\n"}
+,{"stream_name":"stdout","time":2108.186167902,"data":"09:09:40 a6 seed 0 total secs 1800.1\n"}
+,{"stream_name":"stdout","time":2315.37933596,"data":"09:13:07 a6 seed 1 S1-S3 done {'rankgauss': 143.0, 's1_train': 20.9, 's1_encode': 1.7, 's2_kmeans': 58.3, 's2_assign': 50.7, 's3_rho': 0.0, 'eps': 67.6} encoder loss 7.48 eps_S 0.9897\n"}
+,{"stream_name":"stdout","time":2389.789334639,"data":"09:14:21 a6 PROBCOVER 20 hgb seed 1 macroF1 0.2243 cov 0.659 thm1 True thm3  secs 72.1\n"}
+,{"stream_name":"stdout","time":2416.603820191,"data":"09:14:48 a6 PROBCOVER 20 mlp seed 1 macroF1 0.2305 cov 0.659 thm1 True thm3  secs 82.4\n"}
+,{"stream_name":"stdout","time":2418.758985606,"data":"09:14:50 a6 PROBCOVER-PLAIN 20 hgb seed 1 macroF1 0.0758 secs 57.6\n"}
+,{"stream_name":"stderr","time":2418.762278018,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":2418.762301527,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2418.842465431,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (40) reached and the optimization hasn't converged yet.\n"}
+,{"stream_name":"stderr","time":2418.84249862,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":2422.088193579,"data":"09:14:54 a6 PROBCOVER-PLAIN 20 mlp seed 1 macroF1 0.2202 secs 57.7\n"}
+,{"stream_name":"stdout","time":2608.754528574,"data":"09:18:00 a6 PROBCOVER 50 hgb seed 1 macroF1 0.2402 cov 0.697 thm1 True thm3  secs 184.9\n"}
+,{"stream_name":"stdout","time":2650.210023958,"data":"09:18:42 a6 PROBCOVER 50 mlp seed 1 macroF1 0.2633 cov 0.697 thm1 True thm3  secs 178.5\n"}
+,{"stream_name":"stdout","time":2693.306098077,"data":"09:19:25 a6 PROBCOVER-PLAIN 50 hgb seed 1 macroF1 0.1827 secs 178.9\n"}
+,{"stream_name":"stderr","time":2693.309434514,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":2693.309459666,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2693.405372637,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (40) reached and the optimization hasn't converged yet.\n"}
+,{"stream_name":"stderr","time":2693.405414246,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":2696.590464377,"data":"09:19:28 a6 PROBCOVER-PLAIN 50 mlp seed 1 macroF1 0.1878 secs 138.8\n"}
+,{"stream_name":"stdout","time":3023.351783958,"data":"09:24:55 a6 PROBCOVER-PLAIN 100 hgb seed 1 macroF1 0.392 secs 325.0\n"}
+,{"stream_name":"stderr","time":3023.355150358,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":3023.355176284,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":3026.440996833,"data":"09:24:58 a6 PROBCOVER-PLAIN 100 mlp seed 1 macroF1 0.2729 secs 273.7\n"}
+,{"stream_name":"stdout","time":3698.216084261,"data":"09:36:10 a6 PROBCOVER 200 hgb seed 1 macroF1 0.4538 cov 0.799 thm1 True thm3  secs 669.9\n"}
+,{"stream_name":"stdout","time":3744.849530723,"data":"09:36:56 a6 PROBCOVER 200 mlp seed 1 macroF1 0.4558 cov 0.799 thm1 True thm3  secs 589.8\n"}
+,{"stream_name":"stdout","time":3821.354252401,"data":"09:38:13 a6 PROBCOVER-PLAIN 200 hgb seed 1 macroF1 0.4371 secs 617.2\n"}
+,{"stream_name":"stderr","time":3821.357833019,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":3821.357862507,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3821.526490017,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (40) reached and the optimization hasn't converged yet.\n"}
+,{"stream_name":"stderr","time":3821.526527661,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":3824.733399539,"data":"09:38:16 a6 PROBCOVER-PLAIN 200 mlp seed 1 macroF1 0.437 secs 544.0\n"}
+,{"stream_name":"stdout","time":3824.871144098,"data":"09:38:16 a6 seed 1 total secs 1716.7\n"}
+,{"stream_name":"stdout","time":4032.008415821,"data":"09:41:44 a6 seed 2 S1-S3 done {'rankgauss': 143.0, 's1_train': 20.8, 's1_encode': 1.7, 's2_kmeans': 58.3, 's2_assign': 50.9, 's3_rho': 0.0, 'eps': 67.7} encoder loss 7.48 eps_S 0.9883\n"}
+,{"stream_name":"stdout","time":4181.964094835,"data":"09:44:13 a6 PROBCOVER 20 hgb seed 2 macroF1 0.2365 cov 0.303 thm1 True thm3  secs 147.6\n"}
+,{"stream_name":"stdout","time":4211.376370081,"data":"09:44:43 a6 PROBCOVER 20 mlp seed 2 macroF1 0.2802 cov 0.303 thm1 True thm3  secs 84.9\n"}
+,{"stream_name":"stdout","time":4213.696934064,"data":"09:44:45 a6 PROBCOVER-PLAIN 20 hgb seed 2 macroF1 0.0757 secs 57.7\n"}
+,{"stream_name":"stderr","time":4213.699788236,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":4213.699812801,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4213.776528089,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (40) reached and the optimization hasn't converged yet.\n"}
+,{"stream_name":"stderr","time":4213.776563293,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":4216.991120167,"data":"09:44:49 a6 PROBCOVER-PLAIN 20 mlp seed 2 macroF1 0.2228 secs 57.7\n"}
+,{"stream_name":"stdout","time":4373.292131381,"data":"09:47:25 a6 PROBCOVER 50 hgb seed 2 macroF1 0.2883 cov 0.706 thm1 True thm3  secs 154.5\n"}
+,{"stream_name":"stdout","time":4400.089979966,"data":"09:47:52 a6 PROBCOVER 50 mlp seed 2 macroF1 0.2701 cov 0.706 thm1 True thm3  secs 163.8\n"}
+,{"stream_name":"stdout","time":4435.022510073,"data":"09:48:27 a6 PROBCOVER-PLAIN 50 hgb seed 2 macroF1 0.279 secs 170.7\n"}
+,{"stream_name":"stderr","time":4435.025963614,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":4435.025986474,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":4438.028473155,"data":"09:48:30 a6 PROBCOVER-PLAIN 50 mlp seed 2 macroF1 0.0758 secs 138.6\n"}
+,{"stream_name":"stdout","time":4770.420972142,"data":"09:54:02 a6 PROBCOVER-PLAIN 100 hgb seed 2 macroF1 0.3848 secs 330.8\n"}
+,{"stream_name":"stderr","time":4770.424040708,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":4770.424058246,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4770.538645633,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (40) reached and the optimization hasn't converged yet.\n"}
+,{"stream_name":"stderr","time":4770.538678546,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":4773.765051695,"data":"09:54:05 a6 PROBCOVER-PLAIN 100 mlp seed 2 macroF1 0.3972 secs 273.9\n"}
+,{"stream_name":"stdout","time":5348.460681835,"data":"10:03:40 a6 PROBCOVER 200 hgb seed 2 macroF1 0.416 cov 0.799 thm1 True thm3  secs 572.8\n"}
+,{"stream_name":"stdout","time":5407.275294325,"data":"10:04:39 a6 PROBCOVER 200 mlp seed 2 macroF1 0.4349 cov 0.799 thm1 True thm3  secs 601.8\n"}
+,{"stream_name":"stdout","time":5484.449494689,"data":"10:05:56 a6 PROBCOVER-PLAIN 200 hgb seed 2 macroF1 0.4059 secs 618.0\n"}
+,{"stream_name":"stderr","time":5484.453003122,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":5484.453034011,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":5487.767014499,"data":"10:05:59 a6 PROBCOVER-PLAIN 200 mlp seed 2 macroF1 0.3963 secs 544.0\n"}
+,{"stream_name":"stdout","time":5487.901533817,"data":"10:05:59 a6 seed 2 total secs 1663.0\n"}
+,{"stream_name":"stdout","time":5695.187444267,"data":"10:09:27 a6 seed 3 S1-S3 done {'rankgauss': 143.0, 's1_train': 20.8, 's1_encode': 1.9, 's2_kmeans': 58.2, 's2_assign': 50.9, 's3_rho': 0.0, 'eps': 67.6} encoder loss 7.479 eps_S 0.9889\n"}
+,{"stream_name":"stdout","time":5815.512480498,"data":"10:11:27 a6 PROBCOVER 20 hgb seed 3 macroF1 0.2137 cov 0.439 thm1 True thm3  secs 118.1\n"}
+,{"stream_name":"stdout","time":5843.572064886,"data":"10:11:55 a6 PROBCOVER 20 mlp seed 3 macroF1 0.1767 cov 0.439 thm1 True thm3  secs 83.6\n"}
+,{"stream_name":"stdout","time":5845.648786628,"data":"10:11:57 a6 PROBCOVER-PLAIN 20 hgb seed 3 macroF1 0.0758 secs 57.5\n"}
+,{"stream_name":"stderr","time":5845.651965271,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":5845.651991757,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":5845.732438255,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (40) reached and the optimization hasn't converged yet.\n"}
+,{"stream_name":"stderr","time":5845.732491281,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":5848.867026491,"data":"10:12:00 a6 PROBCOVER-PLAIN 20 mlp seed 3 macroF1 0.1681 secs 57.7\n"}
+,{"stream_name":"stdout","time":6065.867535491,"data":"10:15:37 a6 PROBCOVER 50 hgb seed 3 macroF1 0.3295 cov 0.492 thm1 True thm3  secs 215.1\n"}
+,{"stream_name":"stdout","time":6113.017403381,"data":"10:16:25 a6 PROBCOVER 50 mlp seed 3 macroF1 0.3471 cov 0.492 thm1 True thm3  secs 184.0\n"}
+,{"stream_name":"stdout","time":6155.360542924,"data":"10:17:07 a6 PROBCOVER-PLAIN 50 hgb seed 3 macroF1 0.3715 secs 178.0\n"}
+,{"stream_name":"stderr","time":6155.364424605,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":6155.364455043,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6155.465360826,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (40) reached and the optimization hasn't converged yet.\n"}
+,{"stream_name":"stderr","time":6155.465385925,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":6158.65875569,"data":"10:17:10 a6 PROBCOVER-PLAIN 50 mlp seed 3 macroF1 0.2733 secs 138.7\n"}
+,{"stream_name":"stdout","time":6494.450755752,"data":"10:22:46 a6 PROBCOVER-PLAIN 100 hgb seed 3 macroF1 0.4042 secs 334.0\n"}
+,{"stream_name":"stderr","time":6494.453923214,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":6494.453947297,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6494.569964332,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (40) reached and the optimization hasn't converged yet.\n"}
+,{"stream_name":"stderr","time":6494.569991396,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":6497.80614765,"data":"10:22:49 a6 PROBCOVER-PLAIN 100 mlp seed 3 macroF1 0.3641 secs 273.8\n"}
+,{"stream_name":"stdout","time":7132.321709504,"data":"10:33:24 a6 PROBCOVER 200 hgb seed 3 macroF1 0.4376 cov 0.586 thm1 True thm3  secs 632.6\n"}
+,{"stream_name":"stdout","time":7188.620586132,"data":"10:34:20 a6 PROBCOVER 200 mlp seed 3 macroF1 0.4563 cov 0.586 thm1 True thm3  secs 599.2\n"}
+,{"stream_name":"stdout","time":7265.101228203,"data":"10:35:37 a6 PROBCOVER-PLAIN 200 hgb seed 3 macroF1 0.4416 secs 617.2\n"}
+,{"stream_name":"stderr","time":7265.104190516,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":7265.104213293,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":7265.260533045,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (40) reached and the optimization hasn't converged yet.\n"}
+,{"stream_name":"stderr","time":7265.260567543,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":7268.425343032,"data":"10:35:40 a6 PROBCOVER-PLAIN 200 mlp seed 3 macroF1 0.4102 secs 543.9\n"}
+,{"stream_name":"stdout","time":7268.563265426,"data":"10:35:40 a6 seed 3 total secs 1780.7\n"}
+,{"stream_name":"stdout","time":7475.024226739,"data":"10:39:07 a6 seed 4 S1-S3 done {'rankgauss': 143.0, 's1_train': 20.7, 's1_encode': 1.7, 's2_kmeans': 58.1, 's2_assign': 50.6, 's3_rho': 0.0, 'eps': 67.6} encoder loss 7.489 eps_S 0.9903\n"}
+,{"stream_name":"stdout","time":7627.33228884,"data":"10:41:39 a6 PROBCOVER 20 hgb seed 4 macroF1 0.2277 cov 0.445 thm1 True thm3  secs 150.0\n"}
+,{"stream_name":"stdout","time":7655.672889426,"data":"10:42:07 a6 PROBCOVER 20 mlp seed 4 macroF1 0.2215 cov 0.445 thm1 True thm3  secs 83.8\n"}
+,{"stream_name":"stdout","time":7657.927097748,"data":"10:42:09 a6 PROBCOVER-PLAIN 20 hgb seed 4 macroF1 0.0758 secs 57.7\n"}
+,{"stream_name":"stderr","time":7657.930299442,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":7657.9303366,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":7658.00797928,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (40) reached and the optimization hasn't converged yet.\n"}
+,{"stream_name":"stderr","time":7658.008014264,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":7661.170785486,"data":"10:42:13 a6 PROBCOVER-PLAIN 20 mlp seed 4 macroF1 0.2038 secs 57.6\n"}
+,{"stream_name":"stdout","time":7822.144262872,"data":"10:44:54 a6 PROBCOVER 50 hgb seed 4 macroF1 0.2818 cov 0.483 thm1 True thm3  secs 159.2\n"}
+,{"stream_name":"stdout","time":7848.014717136,"data":"10:45:20 a6 PROBCOVER 50 mlp seed 4 macroF1 0.2206 cov 0.483 thm1 True thm3  secs 162.7\n"}
+,{"stream_name":"stdout","time":7883.570644095,"data":"10:45:55 a6 PROBCOVER-PLAIN 50 hgb seed 4 macroF1 0.2724 secs 171.3\n"}
+,{"stream_name":"stderr","time":7883.573954289,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":7883.573982766,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":7886.598452324,"data":"10:45:58 a6 PROBCOVER-PLAIN 50 mlp seed 4 macroF1 0.1907 secs 138.6\n"}
+,{"stream_name":"stdout","time":8214.025919392,"data":"10:51:26 a6 PROBCOVER-PLAIN 100 hgb seed 4 macroF1 0.3968 secs 325.6\n"}
+,{"stream_name":"stderr","time":8214.029382352,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":8214.029410718,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":8217.153282631,"data":"10:51:29 a6 PROBCOVER-PLAIN 100 mlp seed 4 macroF1 0.3512 secs 273.7\n"}
+,{"stream_name":"stdout","time":8792.255036203,"data":"11:01:04 a6 PROBCOVER 200 hgb seed 4 macroF1 0.423 cov 0.582 thm1 True thm3  secs 573.2\n"}
+,{"stream_name":"stdout","time":8835.430796566,"data":"11:01:47 a6 PROBCOVER 200 mlp seed 4 macroF1 0.4572 cov 0.582 thm1 True thm3  secs 586.1\n"}
+,{"stream_name":"stdout","time":8913.303841475,"data":"11:03:05 a6 PROBCOVER-PLAIN 200 hgb seed 4 macroF1 0.4128 secs 618.6\n"}
+,{"stream_name":"stderr","time":8913.307442337,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:609: UserWarning: Got `batch_size` less than 1 or larger than sample size. It is going to be clipped\n"}
+,{"stream_name":"stderr","time":8913.307460907,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":8916.456680848,"data":"11:03:08 a6 PROBCOVER-PLAIN 200 mlp seed 4 macroF1 0.2577 secs 543.8\n"}
+,{"stream_name":"stdout","time":8916.587176291,"data":"11:03:08 a6 seed 4 total secs 1648.0\n"}
+,{"stream_name":"stdout","time":8916.610766081,"data":"11:03:08 DONE total secs 8900.9\n"}
+,{"stream_name":"stderr","time":8921.778777079,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":8921.778808853,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":8922.008229416,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":8922.008271471,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":8922.781568038,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":8923.969895459,"data":"[NbConvertApp] Writing 541592 bytes to __results__.html\n"}
+]

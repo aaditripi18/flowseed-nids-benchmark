@@ -1,0 +1,11 @@
+[{"stream_name":"stdout","time":17.031116882,"data":"15:11:32 env {'dataset': 'NF-BoT-IoT-v3', 'seeds': [0, 1, 2, 3, 4], 'smoke': False, 'python': '3.13.16', 'kaggle': True, 'amendment': 'A5 attack families', 'torch': '2.11.0+cu130', 'cuda': True, 'gpu': 'Tesla T4'}\n"}
+,{"stream_name":"stdout","time":17.031199019,"data":"15:11:32 downloading NF-BoT-IoT-v3 72956946 bytes\n"}
+,{"stream_name":"stdout","time":98.619127814,"data":"15:12:54 data {'n': 16933808, 'pool': 10160284, 'test': 5080143, 'pool_counts': {'Benign': 50086, 'DDoS': 380876, 'DoS': 8034190, 'Reconnaissance': 1695132, 'Theft': 0}, 'test_counts': {'Benign': 1665, 'DDoS': 5076863, 'DoS': 0, 'Reconnaissance': 0, 'Theft': 1615}, 'scored': ['Benign', 'DDoS'], 'load_secs': 81.6}\n"}
+,{"stream_name":"stdout","time":98.619544944,"data":"15:12:54 NOT SCORABLE: fewer than 3 scored families (Amendment A5)\n"}
+,{"stream_name":"stderr","time":103.833496835,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":103.833538353,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":104.095289879,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":104.095316099,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":104.862661635,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":105.925349535,"data":"[NbConvertApp] Writing 363035 bytes to __results__.html\n"}
+]
