@@ -421,13 +421,18 @@ for ds in DS:
         rec = pd.DataFrame([json.loads(x) for x in sub[sub.model == mb].fam_recall]).mean() * 100
         for f, v in rec.items():
             fam_rows.append(dict(ds=ds, method=m, family=f, recall=round(v, 2)))
+# readable, distinct family labels for Fig. 4 (raw CIC18 names are long and share prefixes)
+FAMLABEL = {"Brute_Force_-Web": "BruteForce-Web", "Brute_Force_-XSS": "BruteForce-XSS", "DDOS_attack-HOIC": "DDoS-HOIC",
+            "DDOS_attack-LOIC-UDP": "DDoS-LOIC-UDP", "DDoS_attacks-LOIC-HTTP": "DDoS-LOIC-HTTP",
+            "DoS_attacks-GoldenEye": "DoS-GoldenEye", "DoS_attacks-Hulk": "DoS-Hulk", "DoS_attacks-SlowHTTPTest": "DoS-SlowHTTP",
+            "DoS_attacks-Slowloris": "DoS-Slowloris", "Infilteration": "Infiltration", "SQL_Injection": "SQL-Injection"}
 FR = pd.DataFrame(fam_rows); FR.to_csv(HERE / "tables" / "family_recall.csv", index=False)
 fig, axs = plt.subplots(1, 4, figsize=(7.16, 3.3), gridspec_kw={"width_ratios": [10, 10, 5, 15]})
 for ax, ds in zip(axs, DS):
     M = FR[FR.ds == ds].pivot(index="method", columns="family", values="recall").loc[[p for p in pick if p in FR[FR.ds == ds].method.unique()]]
     im = ax.imshow(M.values, cmap="viridis", vmin=0, vmax=100, aspect="auto")
     ax.set_yticks(range(len(M))); ax.set_yticklabels([PLAINNAME[i] for i in M.index] if ds == DS[0] else [])
-    ax.set_xticks(range(M.shape[1])); ax.set_xticklabels([c[:14] for c in M.columns], rotation=90, fontsize=5.5)
+    ax.set_xticks(range(M.shape[1])); ax.set_xticklabels([FAMLABEL.get(c, c) for c in M.columns], rotation=90, fontsize=5.5)
     ax.set_title(ds)
     for (i, j), v in np.ndenumerate(M.values):
         ax.text(j, i, f"{v:.0f}", ha="center", va="center", fontsize=4.5, color="w" if v < 60 else "k")
