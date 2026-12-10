@@ -26,6 +26,7 @@ All runs use a per-family chronological 60/10/30 split (pool / gap / test, order
 | `pilot/` | Pilot run on CIC-IDS2017/2018 that fixed the protocol. |
 | `paper/analysis.py` | Computes every result number, result table and result figure of the paper from the raw CSVs. |
 | `paper/split_schematic.py` | Draws Fig. 1, the schematic of the per-family chronological split (reads no data). |
+| `paper/architecture_diagram.py` | Draws Fig. 2, the overall four-stage benchmark pipeline (reads no data). |
 | `paper/numbers.json`, `paper/tables/`, `paper/figures/` | Outputs of `analysis.py` (figures as 300-dpi PNG and vector PDF). |
 | `PROTOCOL.md` | Decision gates and dated amendments, written before the runs they govern, with the verdicts. |
 
@@ -39,10 +40,11 @@ cd paper
 python analysis.py
 ```
 
-This rewrites `numbers.json`, `tables/` and `figures/` from the CSVs under `phase3/`. Fig. 1 is drawn separately:
+This rewrites `numbers.json`, `tables/` and `figures/` from the CSVs under `phase3/`. Figs. 1 and 2 are drawn separately:
 
 ```bash
 python split_schematic.py
+python architecture_diagram.py
 ```
 
 ## Map of the manuscript's figures and tables
@@ -52,10 +54,11 @@ Numbering follows the submitted manuscript. Every number quoted in the text is i
 | Item | Content | Produced by | Output |
 |---|---|---|---|
 | Fig. 1 | Per-family chronological split (schematic) | `python split_schematic.py` | `figures/split_schematic.pdf/.png` |
-| Fig. 2 | Critical-difference diagram, B = 50 and 100 | `python analysis.py` | `figures/cd_diagram.pdf/.png` |
-| Fig. 3 | Mean effect of propagation by dataset and budget | `python analysis.py` | `figures/propagation.pdf/.png` |
-| Fig. 4 | Macro-F1 against the label budget | `python analysis.py` | `figures/budget_curves.pdf/.png` |
-| Fig. 5 | Recall per attack family at B = 100 | `python analysis.py` | `figures/family_recall.pdf/.png` |
+| Fig. 2 | Overall benchmark pipeline (schematic) | `python architecture_diagram.py` | `figures/architecture_pipeline.pdf/.png` |
+| Fig. 3 | Critical-difference diagram, B = 50 and 100 | `python analysis.py` | `figures/cd_diagram.pdf/.png` |
+| Fig. 4 | Mean effect of propagation by dataset and budget | `python analysis.py` | `figures/propagation.pdf/.png` |
+| Fig. 5 | Macro-F1 against the label budget | `python analysis.py` | `figures/budget_curves.pdf/.png` |
+| Fig. 6 | Recall per attack family at B = 100 | `python analysis.py` | `figures/family_recall.pdf/.png` |
 | Table 1 | Comparison with prior studies | Written from the cited papers | - |
 | Table 2 | Data sources, scored families, cross-family overlap | `python analysis.py` (counts from `phase3/a6_count.txt`) | `tables/datasets.tex/.csv` |
 | Table 3 | Specification of the 19 methods | Written from `phase3/src/r3_run.py` and Amendment A7 in `PROTOCOL.md` | - |
@@ -70,10 +73,10 @@ Numbering follows the submitted manuscript. Every number quoted in the text is i
 | Table 12 | Coverage diagnostics of FLOWSEED | `python analysis.py` | `tables/flowseed_diag.tex/.csv` |
 | Table 13 | Runtime and memory of the shared stages | `python analysis.py` | `tables/stages.tex/.csv` |
 | Table 14 | Selection time per rule | `python analysis.py` | `tables/selection_secs.tex/.csv` |
-| Table 15 | Recommendations by label budget | Written from Tables 6-9 and Fig. 4 | - |
+| Table 15 | Recommendations by label budget | Written from Tables 6-9 and Fig. 5 | - |
 | Algorithm 1 | FLOWSEED selection and propagation | Implemented in `phase3/src/r3_run.py` | - |
 
-The 5,196 result rows behind Tables 6-14 and Figs. 2-5 are the CSVs under `phase3/results_r2/`, `results_r3/` and `results_r3pc/`, loaded by `phase3/src/r3_report.py` (1,680 rows from Round 2, 3,196 from Round 3, 320 from the ProbCover re-runs, which replace the superseded rows). Seeds, budgets and every setting of a run are fixed in the runner scripts and recorded in each run's `*env.json` and log.
+The 5,196 result rows behind Tables 6-14 and Figs. 3-6 are the CSVs under `phase3/results_r2/`, `results_r3/` and `results_r3pc/`, loaded by `phase3/src/r3_report.py` (1,680 rows from Round 2, 3,196 from Round 3, 320 from the ProbCover re-runs, which replace the superseded rows). Seeds, budgets and every setting of a run are fixed in the runner scripts and recorded in each run's `*env.json` and log.
 
 ## Re-running the experiments
 
