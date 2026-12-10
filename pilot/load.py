@@ -1,10 +1,10 @@
 """Build aligned, sampled CIC-IDS2017 / CSE-CIC-IDS2018 tables for the pilot (see GATES.md).
 Writes pilot/cache/{d17,d18}.parquet. Raw data is read only, never modified."""
-import sys, zipfile, re
+import os, sys, zipfile, re
 import numpy as np, pandas as pd
 from pathlib import Path
 
-RAW = Path("C:/Projects/leakcheck/data/raw")
+RAW = Path(os.environ.get("CIC_RAW", "data/raw"))  # folder holding cicids2017/MachineLearningCSV.zip and cseids2018/*.csv
 OUT = Path(__file__).resolve().parent / "cache"; OUT.mkdir(exist_ok=True)
 rng = np.random.default_rng(12345)
 BENIGN_P18 = 0.04      # keep share of 2018 benign rows while streaming
