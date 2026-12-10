@@ -1,5 +1,7 @@
 # flowseed-nids-benchmark
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25065590.svg)](https://doi.org/10.5281/zenodo.25065590)
+
 Code, raw results and analysis for the benchmark study *"Few labels, millions of flows: a benchmark of label selection, label propagation and tabular foundation models for attack-family intrusion detection under a per-family chronological split"* (Aaditya Tripathi, Parthiban Krishnamoorthy; School of Computer Science and Engineering, Vellore Institute of Technology).
 
 The study compares 19 label-scarce methods for attack-family classification on four NetFlow-v3 datasets (UNSW-NB15, ToN-IoT, BoT-IoT, CSE-CIC-IDS2018; 66,935,021 flows) with 20 to 500 labels:
@@ -87,6 +89,21 @@ No dataset is redistributed here; download each from its publisher.
 
 - **NetFlow-v3** (NF-UNSW-NB15-v3, NF-ToN-IoT-v3, NF-BoT-IoT-v3, NF-CSE-CIC-IDS2018-v3; Luay et al., 2025): published by the University of Queensland in its Research Data Manager. The runners download them automatically through `https://api.rdm.uq.edu.au/datasets/<uuid>/download`; the dataset identifiers and the expected zip sizes are in the `UQ` table at the top of `phase3/src/r3_run.py`, and a download whose size differs stops the run.
 - **CIDDS-001** (Ring et al.) and **LITNET-2020** (Damasevicius et al.), used only in the split audit: available from their original authors. `phase3/src/a6_count.py` expects `cidds001/CIDDS-001.zip` and `litnet2020/ALLinONE.zip` under the data folder given on its command line.
+
+## Citing
+
+Version 1.0.0 of this repository, the version used in the manuscript, is archived on Zenodo: [10.5281/zenodo.25065590](https://doi.org/10.5281/zenodo.25065590). To cite the code and results, cite that DOI; to cite the study, cite the manuscript.
+
+```bibtex
+@misc{tripathi2026flowseedcode,
+  author = {Tripathi, Aaditya},
+  title = {aaditripi18/flowseed-nids-benchmark: v1.0.0},
+  year = {2026},
+  publisher = {Zenodo},
+  version = {v1.0.0},
+  doi = {10.5281/zenodo.25065590}
+}
+```
 
 ## License
 
